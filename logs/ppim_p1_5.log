@@ -1,0 +1,56 @@
+2026-12-28 21:09:54 | WARNING  | pepbenchmark | OGB not found. Using simple atom/bond encoders.
+W1228 21:09:55.126000 128595 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+2026-12-28 21:09:55 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 21:09:55 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 21:09:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:09:56 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=binary_classification but dataset metadata suggests DatasetType.BINARY_CLASSIFICATION
+2026-12-28 21:09:56 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 21:09:56 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_embedding_facebook_esm2_t6_8M_UR50D_plm_concat | seed=46, fold=4, split=protein_mmseqs_cold_split
+2026-12-28 21:09:56 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====4=== successfully
+2026-12-28 21:09:56 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_embedding_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 21:09:56 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_embedding_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 21:11:18 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 0.4635, Val Loss: 0.4138
+2026-12-28 21:16:40 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 0.4131, Val Loss: 0.3969
+2026-12-28 21:23:15 | INFO     | pepbenchmark | [EPOCH 10] Train Loss: 0.3076, Val Loss: 0.4063
+2026-12-28 21:27:08 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 13
+2026-12-28 21:27:08 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_embedding_facebook_esm2_t6_8M_UR50D_plm_concat in 1031.52s
+2026-12-28 21:27:29 | INFO     | pepbenchmark | [METRICS] train: {'accuracy': 0.8600196050973253, 'balanced-accuracy': 0.6371208963335853, 'precision': 0.746742671009772, 'recall': 0.29533011272141707, 'specificity': np.float64(0.9789116799457536), 'f1': 0.42326332794830374, 'micro-f1': 0.8600196050973253, 'macro-f1': 0.6718031544752356, 'weighted-f1': 0.8338882927102058, 'mcc': 0.41072407885895873, 'kappa': 0.360188789449555, 'g-mean': np.float64(0.5376821521890894), 'roc-auc': 0.8716233434581423, 'avg-roc-auc': 0.8716233434581423, 'pr-auc': 0.6045714333609153, 'brier-score': 0.10045503902000583, 'log-loss': 0.3200298349036721}
+2026-12-28 21:27:31 | INFO     | pepbenchmark | [METRICS] valid: {'accuracy': 0.8652935606060606, 'balanced-accuracy': 0.5110160415446728, 'precision': 0.4838709677419355, 'recall': 0.02640845070422535, 'specificity': np.float64(0.9956236323851203), 'f1': 0.05008347245409015, 'micro-f1': 0.8652935606060606, 'macro-f1': 0.48879508060212473, 'weighted-f1': 0.8095198547406499, 'mcc': 0.08806220265243708, 'kappa': 0.03667553788437483, 'g-mean': np.float64(0.16215078666415478), 'roc-auc': 0.6423749691805097, 'avg-roc-auc': 0.6423749691805097, 'pr-auc': 0.2163545685110988, 'brier-score': 0.11461107261259226, 'log-loss': 0.38762433113458417}
+2026-12-28 21:27:34 | INFO     | pepbenchmark | [METRICS] test: {'accuracy': 0.8630007110689737, 'balanced-accuracy': 0.512594166642977, 'precision': 0.53125, 'recall': 0.029310344827586206, 'specificity': np.float64(0.9958779884583677), 'f1': 0.05555555555555555, 'micro-f1': 0.8630007110689737, 'macro-f1': 0.490849589686799, 'weighted-f1': 0.8064609787381082, 'mcc': 0.09997190921137634, 'kappa': 0.04177989931266668, 'g-mean': np.float64(0.17084942858528288), 'roc-auc': 0.652222569671471, 'avg-roc-auc': 0.652222569671471, 'pr-auc': 0.23271283963978684, 'brier-score': 0.11554927975111068, 'log-loss': 0.388230172291024}
+[done] ESM2-8M-protmean PpI fold4 roc-auc=0.6522 epochs=13 1059s
+2026-12-28 21:27:34 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 21:27:34 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 21:27:34 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:27:34 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=binary_classification but dataset metadata suggests DatasetType.BINARY_CLASSIFICATION
+2026-12-28 21:27:34 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 21:27:34 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_embedding_PepBERT-large-UniParc_plm_concat | seed=46, fold=4, split=protein_mmseqs_cold_split
+2026-12-28 21:27:34 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====4=== successfully
+2026-12-28 21:27:34 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_embedding_PepBERT-large-UniParc_plm_concat
+2026-12-28 21:27:34 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_embedding_PepBERT-large-UniParc_plm_concat
+2026-12-28 21:28:51 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 0.4630, Val Loss: 0.4143
+2026-12-28 21:33:58 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 0.3726, Val Loss: 0.3886
+2026-12-28 21:45:00 | INFO     | pepbenchmark | [EPOCH 10] Train Loss: 0.2522, Val Loss: 0.4740
+2026-12-28 21:49:03 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 11
+2026-12-28 21:49:03 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_embedding_PepBERT-large-UniParc_plm_concat in 1289.49s
+2026-12-28 21:50:10 | INFO     | pepbenchmark | [METRICS] train: {'accuracy': 0.8702982775521636, 'balanced-accuracy': 0.6885993395534438, 'precision': 0.7247366922857956, 'recall': 0.4099838969404187, 'specificity': np.float64(0.967214782166469), 'f1': 0.5237066748945799, 'micro-f1': 0.8702982775521636, 'macro-f1': 0.7243170656234048, 'weighted-f1': 0.8551450434450178, 'mcc': 0.48003964859747555, 'kappa': 0.4552406496719721, 'g-mean': np.float64(0.6297161944646074), 'roc-auc': 0.874121294064689, 'avg-roc-auc': 0.874121294064689, 'pr-auc': 0.6245966491695427, 'brier-score': 0.0973655819293188, 'log-loss': 0.31547269544880174}
+2026-12-28 21:50:19 | INFO     | pepbenchmark | [METRICS] valid: {'accuracy': 0.8648200757575758, 'balanced-accuracy': 0.5181777205905014, 'precision': 0.4716981132075472, 'recall': 0.04401408450704225, 'specificity': np.float64(0.9923413566739606), 'f1': 0.08051529790660225, 'micro-f1': 0.8648200757575758, 'macro-f1': 0.5037813489660774, 'weighted-f1': 0.8132144847784968, 'mcc': 0.11142654150072225, 'kappa': 0.05891460285551953, 'g-mean': np.float64(0.20899042162855372), 'roc-auc': 0.6468327195118193, 'avg-roc-auc': 0.6468327195118193, 'pr-auc': 0.23280295847683422, 'brier-score': 0.11595477571277911, 'log-loss': 0.38773780727936924}
+2026-12-28 21:50:27 | INFO     | pepbenchmark | [METRICS] test: {'accuracy': 0.8625266650865134, 'balanced-accuracy': 0.5188413831007003, 'precision': 0.5, 'recall': 0.04482758620689655, 'specificity': np.float64(0.992855179994504), 'f1': 0.08227848101265822, 'micro-f1': 0.8625266650865134, 'macro-f1': 0.5039883309495778, 'weighted-f1': 0.8097504620131089, 'mcc': 0.11760732672136641, 'kappa': 0.06103707933116598, 'g-mean': np.float64(0.2109675358252246), 'roc-auc': 0.6285773848442638, 'avg-roc-auc': 0.6285773848442638, 'pr-auc': 0.22484015367464139, 'brier-score': 0.11974620552296816, 'log-loss': 0.39803701305470307}
+[done] PepBERT-large-UniParc-protmean PpI fold4 roc-auc=0.6286 epochs=11 1373s
+2026-12-28 21:50:27 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 21:50:27 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 21:50:27 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:50:27 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=binary_classification but dataset metadata suggests DatasetType.BINARY_CLASSIFICATION
+2026-12-28 21:50:27 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 21:50:27 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat | seed=46, fold=4, split=protein_mmseqs_cold_split
+2026-12-28 21:50:27 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====4=== successfully
+2026-12-28 21:50:27 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat
+2026-12-28 21:50:27 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat
+2026-12-28 21:57:42 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 0.4638, Val Loss: 0.4100
+2026-12-28 22:20:01 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 0.4539, Val Loss: 0.4006
+2026-12-28 22:24:20 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 7
+2026-12-28 22:24:20 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat in 2032.78s
+2026-12-28 22:24:40 | INFO     | pepbenchmark | [METRICS] train: {'accuracy': 0.8260747794426551, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.8260747794426551, 'macro-f1': 0.45237730061349696, 'weighted-f1': 0.7473949576583163, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.5866075475004771, 'avg-roc-auc': 0.5866075475004771, 'pr-auc': 0.2409620997849837, 'brier-score': 0.14251172948647703, 'log-loss': 0.4585862290340481}
+2026-12-28 22:24:42 | INFO     | pepbenchmark | [METRICS] valid: {'accuracy': 0.865530303030303, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.865530303030303, 'macro-f1': 0.4639593908629442, 'weighted-f1': 0.8031418243347178, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.5161462827842328, 'avg-roc-auc': 0.5161462827842328, 'pr-auc': 0.14535092244803482, 'brier-score': 0.11642476964483273, 'log-loss': 0.39509768018871977}
+2026-12-28 22:24:45 | INFO     | pepbenchmark | [METRICS] test: {'accuracy': 0.8625266650865134, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.8625266650865134, 'macro-f1': 0.4630949350979893, 'weighted-f1': 0.7988634599770482, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.4981341975343737, 'avg-roc-auc': 0.4981341975343737, 'pr-auc': 0.13910265698205876, 'brier-score': 0.11903240629933289, 'log-loss': 0.4023846700371273}
+[done] HELM-BERT-protmean PpI fold4 roc-auc=0.4981 epochs=7 2058s
+[worker finished]

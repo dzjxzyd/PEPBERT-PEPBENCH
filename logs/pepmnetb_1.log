@@ -1,0 +1,134 @@
+2026-12-28 16:42:23 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 16:42:23 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:42:30 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[W1228 16:42:32.431813320 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 15990784, total: 47751888896).
+[W1228 16:42:32.098665494 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 24379392, total: 47751888896).
+[W1228 16:42:33.656254353 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 46137344 bytes (free: 34865152, total: 47751888896).
+[W1228 16:42:33.323365940 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 32768000, total: 47751888896).
+[W1228 16:42:34.412236870 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 48234496 bytes (free: 36962304, total: 47751888896).
+[W1228 16:42:37.979826363 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 9699328, total: 47751888896).
+[W1228 16:42:37.053771349 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 18087936, total: 47751888896).
+[W1228 16:42:37.083087526 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:37.196513908 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 20185088, total: 47751888896).
+[W1228 16:42:37.313859329 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 20185088, total: 47751888896).
+[W1228 16:42:37.395970816 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 48234496 bytes (free: 22282240, total: 47751888896).
+[W1228 16:42:58.487474723 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:58.542609930 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 11796480, total: 47751888896).
+[W1228 16:42:58.570994119 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:58.690661098 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 24379392, total: 47751888896).
+[W1228 16:42:58.776124088 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 28573696, total: 47751888896).
+[W1228 16:42:58.809571406 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 18087936, total: 47751888896).
+[W1228 16:42:58.043195180 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 46137344 bytes (free: 15990784, total: 47751888896).
+[W1228 16:42:59.601650454 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 11796480, total: 47751888896).
+[W1228 16:42:59.674690033 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 48234496 bytes (free: 13893632, total: 47751888896).
+[W1228 16:43:06.397965674 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 9699328, total: 47751888896).
+[W1228 16:43:07.477346714 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 18087936, total: 47751888896).
+[W1228 16:43:07.621407516 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:43:07.152130785 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 35651584 bytes (free: 22282240, total: 47751888896).
+[W1228 16:43:07.221379732 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 28573696, total: 47751888896).
+[W1228 16:43:08.328750182 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 46137344 bytes (free: 11796480, total: 47751888896).
+[W1228 16:43:09.762663768 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 48234496 bytes (free: 11796480, total: 47751888896).
+[W1228 16:43:09.292141986 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 24379392, total: 47751888896).
+[W1228 16:43:09.402238821 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 22282240, total: 47751888896).
+[W1228 16:43:18.949356814 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 20185088, total: 47751888896).
+[W1228 16:43:40.120641425 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 58720256 bytes (free: 36962304, total: 47751888896).
+[W1228 16:43:40.348068888 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 79691776 bytes (free: 20185088, total: 47751888896).
+[W1228 16:43:41.760823558 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 83886080 bytes (free: 47448064, total: 47751888896).
+[W1228 16:43:41.104800594 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:43:46.278913057 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 50331648 bytes (free: 39059456, total: 47751888896).
+[W1228 16:44:23.511440741 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 52428800 bytes (free: 13893632, total: 47751888896).
+[W1228 16:44:26.884643591 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 26476544, total: 47751888896).
+[W1228 16:44:50.391895726 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 58720256 bytes (free: 34865152, total: 47751888896).
+[W1228 16:44:51.637445278 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 79691776 bytes (free: 9699328, total: 47751888896).
+[W1228 16:44:51.080987126 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 83886080 bytes (free: 76808192, total: 47751888896).
+[W1228 16:44:51.181762622 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 90177536 bytes (free: 72613888, total: 47751888896).
+[done] PepMNet antimicrobial fold3 roc-auc=0.8776 epochs=28 1930s lost=0
+2026-12-28 17:14:33 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:14:33 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:14:35 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet antifungal fold0 roc-auc=0.8664 epochs=47 759s lost=0
+2026-12-28 17:27:12 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:27:12 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:27:14 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet anticancer fold0 roc-auc=0.8553 epochs=33 514s lost=0
+2026-12-28 17:35:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet anticancer fold4 roc-auc=0.8658 epochs=38 642s lost=0
+2026-12-28 17:46:29 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:46:29 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:46:31 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet neuropeptide fold3 roc-auc=0.8449 epochs=48 465s lost=0
+2026-12-28 17:54:14 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:54:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:54:16 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet antiinflamatory fold0 roc-auc=0.7587 epochs=43 402s lost=0
+2026-12-28 18:00:56 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:00:56 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:00:58 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet nonfouling fold0 roc-auc=0.7864 epochs=49 448s lost=0
+2026-12-28 18:08:24 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:08:24 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:08:26 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet antiparasitic fold0 roc-auc=0.8608 epochs=41 400s lost=0
+2026-12-28 18:15:05 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:15:05 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:15:06 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet hemolytic fold0 roc-auc=0.7663 epochs=45 163s lost=0
+2026-12-28 18:17:48 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:17:48 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:17:50 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet toxicity fold1 roc-auc=0.5515 epochs=14 33s lost=0
+2026-12-28 18:18:21 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet toxicity fold4 roc-auc=0.4295 epochs=17 39s lost=0
+2026-12-28 18:19:00 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:19:00 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:19:01 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet ace_inhibitory fold3 roc-auc=0.7918 epochs=35 62s lost=0
+2026-12-28 18:20:02 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:20:02 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:20:04 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet antimicrobial_E_coli_mic fold3 mae=0.6718 epochs=23 41s lost=0
+2026-12-28 18:20:44 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:20:44 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:20:45 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet neurotoxin fold2 roc-auc=0.5646 epochs=16 27s lost=0
+2026-12-28 18:21:11 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:21:11 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:21:12 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet antidiabetic fold3 roc-auc=0.6509 epochs=17 25s lost=0
+2026-12-28 18:21:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet antidiabetic fold4 roc-auc=0.6990 epochs=43 65s lost=0
+2026-12-28 18:22:41 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:22:41 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:22:43 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet allergen fold0 roc-auc=0.8678 epochs=77 104s lost=0
+2026-12-28 18:24:25 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:24:25 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:24:26 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet cpp fold4 roc-auc=0.6302 epochs=16 20s lost=0
+2026-12-28 18:24:45 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:24:45 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:24:46 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet antioxidant fold2 roc-auc=0.6097 epochs=63 69s lost=0
+2026-12-28 18:25:54 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:25:54 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:25:55 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet hemolytic_hc50 fold4 mae=0.5715 epochs=20 21s lost=0
+2026-12-28 18:26:15 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:15 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:16 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet antimicrobial_P_aeruginosa_mic fold4 mae=0.6957 epochs=17 12s lost=0
+2026-12-28 18:26:27 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:27 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:28 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet dppiv_inhibitors fold3 roc-auc=0.7383 epochs=13 9s lost=0
+2026-12-28 18:26:35 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet dppiv_inhibitors fold4 roc-auc=0.6570 epochs=12 7s lost=0
+2026-12-28 18:26:43 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:43 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:44 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet ttca fold2 roc-auc=0.8079 epochs=79 47s lost=0
+2026-12-28 18:27:30 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:27:30 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:27:31 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet quorum_sensing fold4 roc-auc=0.5791 epochs=26 9s lost=0
+[worker finished]

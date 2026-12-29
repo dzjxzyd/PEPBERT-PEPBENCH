@@ -1,0 +1,5 @@
+2026-12-28 19:48:07 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 19:48:07 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 19:48:44 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antimicrobial fold0 roc-auc=0.8005 epochs=15 92s lost=0
+[worker finished]

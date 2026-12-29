@@ -1,0 +1,5 @@
+cd /workspace/pepbert_eval/third_party
+curl -sSLf --retry 3 https://codeload.github.com/zhangruochi/pepland/tar.gz/refs/heads/master -o pepland/src.tgz && mkdir -p pepland/src && tar xzf pepland/src.tgz -C pepland/src --strip-components=1 && echo "pepland ready"
+mkdir -p pepfoundry/pkg/pepfoundry/project/core pepfoundry/pkg/pepfoundry/project/utils; R=https://raw.githubusercontent.com/BilodeauGroup/PepFoundry/master
+for f in pepfoundry/__init__.py pepfoundry/interface.py pepfoundry/project/__init__.py pepfoundry/project/core/__init__.py pepfoundry/project/core/amino_acid_builder.py pepfoundry/project/core/library.py pepfoundry/project/core/peptide_builder.py pepfoundry/project/core/amino_acids_library.xlsx pepfoundry/project/utils/__init__.py pepfoundry/project/utils/amino_acid_utils.py pepfoundry/project/utils/peptide_utils.py setup.py; do curl -sSLf --retry 3 -o pepfoundry/pkg/$f $R/$f || echo "FAILED $f"; done; echo "pepfoundry ready"
+/workspace/pepbert_eval/venv/bin/pip install -q --disable-pip-version-check torch_geometric rdkit openpyxl 2>&1 | grep -v -i -e conflict -e requires | tail -2; echo "packages ready"

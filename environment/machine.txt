@@ -1,0 +1,12 @@
+date: Tue Dec 29 11:01:46 UTC 2026
+os: Ubuntu 24.04.4 LTS
+kernel: 6.8.0-138-generic
+python main: Python 3.12.3
+python dgl: Python 3.12.3
+name, driver_version, vbios_version, memory.total [MiB], power.limit [W]
+NVIDIA L40, 615.71.09, 95.02.5D.00.05, 46068 MiB, 300.00 W
+model name	: Intel(R) Xeon(R) Gold 5418Y
+cpu.max: 
+memory.max: 
+torch 2.14.0a0+4fdf77b940.nv26.08 cuda 13.4 cudnn 92500 transformers 4.51.3
+allow_tf32 matmul default True

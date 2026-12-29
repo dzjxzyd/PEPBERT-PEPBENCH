@@ -1,0 +1,3 @@
+16:38:14 graphs ready, PepLand workers: 2
+16:42:14 all large PepBERT weights done; the small ones wait until the other papers' models are finished
+16:42:20 extra workers: HELM 1 PepMNet 3

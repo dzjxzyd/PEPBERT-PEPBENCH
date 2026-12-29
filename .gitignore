@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.lock
+/bench/
+/data/
+/weights/
+/weights_other/
+/third_party/
+/venv/
+/venv_dgl/
+/tmp/

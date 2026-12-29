@@ -1,0 +1,169 @@
+W1228 15:19:44.090000 27332 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+PpI_ba: 1086 proteins, max_len 515
+PpI: 3865 proteins, max_len 603
+W1228 15:33:16.511000 31739 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+2026-12-28 15:33:16 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 15:33:16 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 15:33:16 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 15:33:18 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=regression but dataset metadata suggests DatasetType.REGRESSION
+2026-12-28 15:33:18 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 15:33:18 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat | seed=42, fold=0, split=protein_mmseqs_cold_split
+2026-12-28 15:33:18 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====0=== successfully
+2026-12-28 15:33:18 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 15:33:18 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 15:33:33 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 17.3233, Val Loss: 1.7015
+2026-12-28 15:34:34 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 1.7459, Val Loss: 1.6217
+2026-12-28 15:35:17 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 8
+2026-12-28 15:35:17 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat in 119.18s
+2026-12-28 15:35:17 | INFO     | pepbenchmark | [SAVE MODEL] saved to /workspace/pepbert_eval/tmp/ppi_ESM2-8M__PpI_ba__0/PpI_ba/facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat/protein_mmseqs_cold_split/fold_0_seed_42/model.pt
+2026-12-28 15:35:22 | INFO     | pepbenchmark | [METRICS] train: {'mse': 1.6565855741500854, 'rmse': np.float64(1.2870841363912793), 'mae': 1.0287411212921143, 'r2': 0.27422845363616943, 'pcc': np.float32(0.5256869), 'spearman': np.float64(0.4894741633136014)}
+2026-12-28 15:35:23 | INFO     | pepbenchmark | [METRICS] valid: {'mse': 1.5009201765060425, 'rmse': np.float64(1.2251204742824449), 'mae': 0.9282436966896057, 'r2': 0.08255285024642944, 'pcc': np.float32(0.34706753), 'spearman': np.float64(0.379651633619518)}
+2026-12-28 15:35:24 | INFO     | pepbenchmark | [METRICS] test: {'mse': 1.5661945343017578, 'rmse': np.float64(1.251476941178605), 'mae': 1.011887550354004, 'r2': 0.09849834442138672, 'pcc': np.float32(0.36077338), 'spearman': np.float64(0.3643658544443349)}
+[ERROR] ESM2-8M PpI_ba fold0
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_ppi.py", line 106, in run_one
+    m = r.run(run_seed=42 + fold, fold_seed=fold, split_type="protein_mmseqs_cold_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 1383, in run
+    self.experiment_manager.save_results(
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 252, in save_results
+    json.dump(asdict(results), file, indent=2, ensure_ascii=False)
+  File "/usr/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable
+
+2026-12-28 15:35:24 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 15:35:24 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 15:35:24 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 15:35:25 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=regression but dataset metadata suggests DatasetType.REGRESSION
+2026-12-28 15:35:25 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 15:35:25 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat | seed=43, fold=1, split=protein_mmseqs_cold_split
+2026-12-28 15:35:25 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====1=== successfully
+2026-12-28 15:35:25 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 15:35:25 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat
+2026-12-28 15:35:40 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 16.9231, Val Loss: 2.1478
+2026-12-28 15:36:41 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 1.3681, Val Loss: 1.8899
+2026-12-28 15:37:11 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 7
+2026-12-28 15:37:11 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat in 105.58s
+2026-12-28 15:37:11 | INFO     | pepbenchmark | [SAVE MODEL] saved to /workspace/pepbert_eval/tmp/ppi_ESM2-8M__PpI_ba__1/PpI_ba/facebook_esm2_t30_150M_UR50D_plm_facebook_esm2_t6_8M_UR50D_plm_concat/protein_mmseqs_cold_split/fold_1_seed_43/model.pt
+2026-12-28 15:37:16 | INFO     | pepbenchmark | [METRICS] train: {'mse': 1.7473453283309937, 'rmse': np.float64(1.3218719031475756), 'mae': 1.0407218933105469, 'r2': 0.1976979374885559, 'pcc': np.float32(0.48652112), 'spearman': np.float64(0.4503572151148193)}
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [METRICS] valid: {'mse': 1.7845666408538818, 'rmse': np.float64(1.3358767311596838), 'mae': 1.0302067995071411, 'r2': 0.14563000202178955, 'pcc': np.float32(0.3874379), 'spearman': np.float64(0.37771088527983643)}
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [METRICS] test: {'mse': 1.8171409368515015, 'rmse': np.float64(1.3480137005429513), 'mae': 1.0535869598388672, 'r2': 0.16028255224227905, 'pcc': np.float32(0.40655145), 'spearman': np.float64(0.40799279739932015)}
+[ERROR] ESM2-8M PpI_ba fold1
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_ppi.py", line 106, in run_one
+    m = r.run(run_seed=42 + fold, fold_seed=fold, split_type="protein_mmseqs_cold_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 1383, in run
+    self.experiment_manager.save_results(
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 252, in save_results
+    json.dump(asdict(results), file, indent=2, ensure_ascii=False)
+  File "/usr/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable
+
+2026-12-28 15:37:17 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 15:37:17 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 15:37:17 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 15:37:17 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=regression but dataset metadata suggests DatasetType.REGRESSION
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat | seed=42, fold=0, split=protein_mmseqs_cold_split
+2026-12-28 15:37:17 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====0=== successfully
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat
+2026-12-28 15:37:17 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat
+2026-12-28 15:37:34 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 16.7582, Val Loss: 1.6675
+2026-12-28 15:38:38 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 1.7638, Val Loss: 1.6446
+2026-12-28 15:39:08 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 7
+2026-12-28 15:39:08 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat in 110.99s
+2026-12-28 15:39:08 | INFO     | pepbenchmark | [SAVE MODEL] saved to /workspace/pepbert_eval/tmp/ppi_PepBERT-large-UniParc__PpI_ba__0/PpI_ba/facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat/protein_mmseqs_cold_split/fold_0_seed_42/model.pt
+2026-12-28 15:39:13 | INFO     | pepbenchmark | [METRICS] train: {'mse': 1.8395024538040161, 'rmse': np.float64(1.3562825862643877), 'mae': 1.0640732049942017, 'r2': 0.19409018754959106, 'pcc': np.float32(0.48783574), 'spearman': np.float64(0.4567791557933428)}
+2026-12-28 15:39:13 | INFO     | pepbenchmark | [METRICS] valid: {'mse': 1.485489010810852, 'rmse': np.float64(1.2188063877461637), 'mae': 0.9146990180015564, 'r2': 0.09198522567749023, 'pcc': np.float32(0.33194652), 'spearman': np.float64(0.33320173721258856)}
+2026-12-28 15:39:14 | INFO     | pepbenchmark | [METRICS] test: {'mse': 1.5550925731658936, 'rmse': np.float64(1.2470335092393843), 'mae': 0.9893933534622192, 'r2': 0.10488861799240112, 'pcc': np.float32(0.35398123), 'spearman': np.float64(0.33475416314738127)}
+[ERROR] PepBERT-large-UniParc PpI_ba fold0
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_ppi.py", line 106, in run_one
+    m = r.run(run_seed=42 + fold, fold_seed=fold, split_type="protein_mmseqs_cold_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 1383, in run
+    self.experiment_manager.save_results(
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 252, in save_results
+    json.dump(asdict(results), file, indent=2, ensure_ascii=False)
+  File "/usr/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable
+
+2026-12-28 15:39:14 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 15:39:14 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 15:39:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 15:39:14 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=regression but dataset metadata suggests DatasetType.REGRESSION
+2026-12-28 15:39:14 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 15:39:14 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat | seed=43, fold=1, split=protein_mmseqs_cold_split
+2026-12-28 15:39:14 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====1=== successfully
+2026-12-28 15:39:14 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat
+2026-12-28 15:39:14 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat
+2026-12-28 15:39:28 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 16.6279, Val Loss: 2.0664
+2026-12-28 15:40:13 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 1.6056, Val Loss: 2.0522
+2026-12-28 15:41:05 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 9
+2026-12-28 15:41:05 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat in 110.95s
+2026-12-28 15:41:05 | INFO     | pepbenchmark | [SAVE MODEL] saved to /workspace/pepbert_eval/tmp/ppi_PepBERT-large-UniParc__PpI_ba__1/PpI_ba/facebook_esm2_t30_150M_UR50D_plm_PepBERT-large-UniParc_plm_concat/protein_mmseqs_cold_split/fold_1_seed_43/model.pt
+2026-12-28 15:41:08 | INFO     | pepbenchmark | [METRICS] train: {'mse': 1.5127416849136353, 'rmse': np.float64(1.229935642590146), 'mae': 0.9751967191696167, 'r2': 0.30541735887527466, 'pcc': np.float32(0.57249695), 'spearman': np.float64(0.5259408317200146)}
+2026-12-28 15:41:09 | INFO     | pepbenchmark | [METRICS] valid: {'mse': 1.9287519454956055, 'rmse': np.float64(1.388795141658987), 'mae': 1.0907301902770996, 'r2': 0.07660055160522461, 'pcc': np.float32(0.3502337), 'spearman': np.float64(0.33903819718619094)}
+2026-12-28 15:41:09 | INFO     | pepbenchmark | [METRICS] test: {'mse': 1.8128509521484375, 'rmse': np.float64(1.3464215358306022), 'mae': 1.0671533346176147, 'r2': 0.16226500272750854, 'pcc': np.float32(0.4119315), 'spearman': np.float64(0.3932992925337715)}
+[ERROR] PepBERT-large-UniParc PpI_ba fold1
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_ppi.py", line 106, in run_one
+    m = r.run(run_seed=42 + fold, fold_seed=fold, split_type="protein_mmseqs_cold_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 1383, in run
+    self.experiment_manager.save_results(
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/ppi_model.py", line 252, in save_results
+    json.dump(asdict(results), file, indent=2, ensure_ascii=False)
+  File "/usr/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable
+
+[worker finished]

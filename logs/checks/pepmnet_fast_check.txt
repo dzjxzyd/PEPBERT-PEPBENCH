@@ -1,0 +1,2 @@
+max |batched - authors' loop| = 6.6e-03 | output range -10.86 -0.012 | parameters 95671
+atom feature values: [0.0, 1.0] | bond: [0.0, 1.0]

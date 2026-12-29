@@ -1,0 +1,1 @@
+60 peptides | max |plain PyTorch - authors' DGL| = 3.7e-03 | typical size of an embedding value 3.513 | correlation 0.99999988

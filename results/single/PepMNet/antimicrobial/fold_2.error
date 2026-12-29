@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_graph.py", line 100, in run_dataset
+    t1 = time.time(); pv, pt, hist, n_par = train(key, task, table, make, fwd, y, tr, va, te, 42 + fold); m = {}
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/scripts/eval_graph.py", line 76, in train
+    opt.zero_grad(); loss_fn(fwd(model, table.batch(i)), y[i]).backward(); opt.step()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py", line 979, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 0 has a total capacity of 44.47 GiB of which 45.25 MiB is free. Process 19473 has 30.00 MiB memory in use. Process 23890 has 916.00 MiB memory in use. Process 23849 has 916.00 MiB memory in use. Process 23819 has 912.00 MiB memory in use. Process 23901 has 912.00 MiB memory in use. Process 23826 has 916.00 MiB memory in use. Process 23785 has 916.00 MiB memory in use. Process 23846 has 916.00 MiB memory in use. Process 23662 has 914.00 MiB memory in use. Process 23905 has 912.00 MiB memory in use. Process 23800 has 916.00 MiB memory in use. Process 23756 has 916.00 MiB memory in use. Process 23730 has 912.00 MiB memory in use. Process 23926 has 916.00 MiB memory in use. Process 23931 has 914.00 MiB memory in use. Process 36634 has 944.00 MiB memory in use. Process 36716 has 768.00 MiB memory in use. Process 36731 has 942.00 MiB memory in use. Process 36658 has 906.00 MiB memory in use. Process 36737 has 948.00 MiB memory in use. Process 36719 has 904.00 MiB memory in use. Process 62892 has 5.13 GiB memory in use. Process 62900 has 7.62 GiB memory in use. Process 74067 has 1.79 GiB memory in use. Process 74073 has 1.72 GiB memory in use. Process 82423 has 3.15 GiB memory in use. Process 82414 has 3.30 GiB memory in use. Including non-PyTorch memory, this process has 1006.00 MiB memory in use. Process 84903 has 1.03 GiB memory in use. Process 84935 has 1.04 GiB memory in use. Process 84008 has 840.00 MiB memory in use. 5.34 GiB allowed; Of the allocated memory 445.47 MiB is allocated by PyTorch, and 42.53 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

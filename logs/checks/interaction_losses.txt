@@ -1,0 +1,44 @@
+ESM2-8M
+   fold 0 roc-auc=0.4861 epoch 1: train 0.463 valid 0.410 | epoch 5: train 0.418 valid 0.411
+   fold 1 roc-auc=0.5069 epoch 1: train 0.462 valid 0.412 | epoch 5: train 0.450 valid 0.414
+   fold 2 roc-auc=0.6017 epoch 1: train 0.463 valid 0.421 | epoch 5: train 0.426 valid 0.407 | epoch 10: train 0.327 valid 0.411
+   fold 3 roc-auc=0.5026 epoch 1: train 0.463 valid 0.405 | epoch 5: train 0.447 valid 0.410
+   fold 4 roc-auc=0.4874 epoch 1: train 0.464 valid 0.409 | epoch 5: train 0.433 valid 0.404
+ESM2-8M-protmean
+   fold 0 roc-auc=0.6231 epoch 1: train 0.463 valid 0.416 | epoch 5: train 0.399 valid 0.397
+   fold 1 roc-auc=0.5883 epoch 1: train 0.461 valid 0.409 | epoch 5: train 0.406 valid 0.396
+   fold 2 roc-auc=0.6270 epoch 1: train 0.462 valid 0.414 | epoch 5: train 0.402 valid 0.407 | epoch 10: train 0.286 valid 0.414
+   fold 3 roc-auc=0.6393 epoch 1: train 0.463 valid 0.406 | epoch 5: train 0.392 valid 0.401 | epoch 10: train 0.282 valid 0.415
+   fold 4 roc-auc=0.6522 epoch 1: train 0.464 valid 0.414 | epoch 5: train 0.413 valid 0.397 | epoch 10: train 0.308 valid 0.406
+HELM-BERT
+   fold 0 roc-auc=0.5135 epoch 1: train 0.464 valid 0.409 | epoch 5: train 0.454 valid 0.419
+   fold 1 roc-auc=0.5089 epoch 1: train 0.463 valid 0.410 | epoch 5: train 0.453 valid 0.411
+   fold 2 roc-auc=0.4971 epoch 1: train 0.463 valid 0.414 | epoch 5: train 0.454 valid 0.414
+   fold 3 roc-auc=0.5052 epoch 1: train 0.463 valid 0.405 | epoch 5: train 0.453 valid 0.408
+   fold 4 roc-auc=0.4889 epoch 1: train 0.465 valid 0.406 | epoch 5: train 0.455 valid 0.403
+HELM-BERT-protmean
+   fold 0 roc-auc=0.5071 epoch 1: train 0.463 valid 0.414 | epoch 5: train 0.453 valid 0.412
+   fold 1 roc-auc=0.5091 epoch 1: train 0.462 valid 0.410 | epoch 5: train 0.452 valid 0.411
+   fold 2 roc-auc=0.5055 epoch 1: train 0.462 valid 0.412 | epoch 5: train 0.453 valid 0.413
+   fold 3 roc-auc=0.5118 epoch 1: train 0.464 valid 0.406 | epoch 5: train 0.453 valid 0.410
+   fold 4 roc-auc=0.4981 epoch 1: train 0.464 valid 0.410 | epoch 5: train 0.454 valid 0.401
+HELM-BERT-protmean-lr2e-5
+   fold 0 roc-auc=0.5200 epoch 1: train 0.467 valid 0.410 | epoch 5: train 0.447 valid 0.418
+   fold 1 roc-auc=0.5075 epoch 1: train 0.464 valid 0.409 | epoch 5: train 0.445 valid 0.420
+   fold 2 roc-auc=0.5148 epoch 1: train 0.465 valid 0.413 | epoch 5: train 0.443 valid 0.428
+   fold 3 roc-auc=0.5102 epoch 1: train 0.467 valid 0.406 | epoch 5: train 0.457 valid 0.407
+   fold 4 roc-auc=0.5046 epoch 1: train 0.467 valid 0.403 | epoch 5: train 0.451 valid 0.400
+PepBERT-large-UniParc
+   fold 0 roc-auc=0.4763 epoch 1: train 0.462 valid 0.412 | epoch 5: train 0.376 valid 0.417
+   fold 1 roc-auc=0.6195 epoch 1: train 0.462 valid 0.416 | epoch 5: train 0.441 valid 0.408 | epoch 10: train 0.356 valid 0.401 | epoch 15: train 0.287 valid 0.429
+   fold 2 roc-auc=0.5650 epoch 1: train 0.462 valid 0.424 | epoch 5: train 0.389 valid 0.411
+   fold 3 roc-auc=0.6123 epoch 1: train 0.463 valid 0.406 | epoch 5: train 0.373 valid 0.398
+   fold 4 roc-auc=0.5277 epoch 1: train 0.464 valid 0.411 | epoch 5: train 0.415 valid 0.411
+PepBERT-large-UniParc-protmean
+   fold 0 roc-auc=0.5850 epoch 1: train 0.463 valid 0.415 | epoch 5: train 0.380 valid 0.404
+   fold 1 roc-auc=0.6342 epoch 1: train 0.460 valid 0.413 | epoch 5: train 0.369 valid 0.391
+   fold 2 roc-auc=0.5949 epoch 1: train 0.462 valid 0.414 | epoch 5: train 0.384 valid 0.397
+   fold 3 roc-auc=0.5622 epoch 1: train 0.463 valid 0.408 | epoch 5: train 0.365 valid 0.402
+   fold 4 roc-auc=0.6286 epoch 1: train 0.463 valid 0.414 | epoch 5: train 0.373 valid 0.389 | epoch 10: train 0.252 valid 0.474
+pairs 44148 peptides 5931 proteins 3865 | share of pairs whose peptide is seen with both labels 1.0 | protein seen with both labels 1.0
+{'count': 5931.0, 'mean': 7.4, 'std': 2.8, 'min': 1.0, '25%': 6.0, '50%': 7.0, '75%': 9.0, 'max': 42.0}

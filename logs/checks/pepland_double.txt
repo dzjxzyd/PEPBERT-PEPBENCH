@@ -1,0 +1,1 @@
+double precision, max difference to the authors' code: 2.1e-14 over 20 peptides

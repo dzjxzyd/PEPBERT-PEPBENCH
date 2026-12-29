@@ -1,0 +1,23 @@
+2026-12-28 23:06:08 | WARNING  | pepbenchmark | OGB not found. Using simple atom/bond encoders.
+W1228 23:06:09.383000 165548 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+2026-12-28 23:06:09 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 23:06:09 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 23:06:09 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 23:06:11 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=binary_classification but dataset metadata suggests DatasetType.BINARY_CLASSIFICATION
+2026-12-28 23:06:11 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 23:06:11 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_embedding_ESM2-8M_plm_concat | seed=42, fold=0, split=protein_mmseqs_cold_split
+2026-12-28 23:06:12 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====0=== successfully
+2026-12-28 23:06:12 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_embedding_ESM2-8M_plm_concat
+2026-12-28 23:06:12 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_embedding_ESM2-8M_plm_concat
+2026-12-28 23:06:13 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 0.6943, Val Loss: 0.6932
+2026-12-28 23:06:18 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 0.6932, Val Loss: 0.6921
+2026-12-28 23:06:24 | INFO     | pepbenchmark | [EPOCH 10] Train Loss: 0.6830, Val Loss: 0.6667
+2026-12-28 23:06:30 | INFO     | pepbenchmark | [EPOCH 15] Train Loss: 0.5752, Val Loss: 0.4880
+2026-12-28 23:06:36 | INFO     | pepbenchmark | [EPOCH 20] Train Loss: 0.2213, Val Loss: 0.1475
+2026-12-28 23:06:42 | INFO     | pepbenchmark | [EPOCH 25] Train Loss: 0.0625, Val Loss: 0.0487
+2026-12-28 23:06:48 | INFO     | pepbenchmark | [EPOCH 30] Train Loss: 0.0281, Val Loss: 0.0226
+2026-12-28 23:06:48 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_embedding_ESM2-8M_plm_concat in 36.36s
+2026-12-28 23:06:48 | INFO     | pepbenchmark | [METRICS] train: {'accuracy': 0.9921875, 'balanced-accuracy': 0.9921875, 'precision': 0.9960629921259843, 'recall': 0.98828125, 'specificity': np.float64(0.99609375), 'f1': 0.9921568627450981, 'micro-f1': 0.9921875, 'macro-f1': 0.9921873807888915, 'weighted-f1': 0.9921873807888915, 'mcc': 0.9844050421161927, 'kappa': 0.984375, 'g-mean': np.float64(0.9921798105016991), 'roc-auc': 0.9998321533203125, 'avg-roc-auc': 0.9998321533203125, 'pr-auc': 0.9998342485453121, 'brier-score': 0.005941590745133717, 'log-loss': 0.02260830994771859}
+2026-12-28 23:06:49 | INFO     | pepbenchmark | [METRICS] valid: {'accuracy': 0.9921875, 'balanced-accuracy': 0.9921875, 'precision': 0.9960629921259843, 'recall': 0.98828125, 'specificity': np.float64(0.99609375), 'f1': 0.9921568627450981, 'micro-f1': 0.9921875, 'macro-f1': 0.9921873807888915, 'weighted-f1': 0.9921873807888915, 'mcc': 0.9844050421161927, 'kappa': 0.984375, 'g-mean': np.float64(0.9921798105016991), 'roc-auc': 0.9998321533203125, 'avg-roc-auc': 0.9998321533203125, 'pr-auc': 0.9998342485453121, 'brier-score': 0.005941590745133717, 'log-loss': 0.02260830994771859}
+2026-12-28 23:06:49 | INFO     | pepbenchmark | [METRICS] test: {'accuracy': 0.9921875, 'balanced-accuracy': 0.9921875, 'precision': 0.9960629921259843, 'recall': 0.98828125, 'specificity': np.float64(0.99609375), 'f1': 0.9921568627450981, 'micro-f1': 0.9921875, 'macro-f1': 0.9921873807888915, 'weighted-f1': 0.9921873807888915, 'mcc': 0.9844050421161927, 'kappa': 0.984375, 'g-mean': np.float64(0.9921798105016991), 'roc-auc': 0.9998321533203125, 'avg-roc-auc': 0.9998321533203125, 'pr-auc': 0.9998342485453121, 'brier-score': 0.005941590745133717, 'log-loss': 0.02260830994771859}
+[overfit] ESM2-8M lr 0.0001: loss on the 512 pairs after epochs 1,5,10,...: [0.693, 0.692, 0.667, 0.488, 0.148, 0.049, 0.023] | ROC-AUC on them 1.000 | encoder weights changed: 99 of 104 tensors; not changed: ['embeddings.position_embeddings.weight', 'pooler.dense.weight', 'pooler.dense.bias', 'contact_head.regression.weight', 'contact_head.regression.bias']

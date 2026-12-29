@@ -1,0 +1,31 @@
+example canonical: PEPTIDE1{K.R.K.G}$$$$ [1, 73, 39, 28, 16, 37, 6, 37]
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: label
+nc-antibacterial   ecfp_split   n=  1644 tokens median 41 max 199  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: label
+nc-antifungal      ecfp_split   n=   403 tokens median 43 max 141  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:25 | INFO     | pepbenchmark | Loaded official feature: label
+nc-antimicrobial   ecfp_split   n=  2453 tokens median 45 max 143  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:26 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:26 | INFO     | pepbenchmark | Loaded official feature: label
+nc-hemolytic       ecfp_split   n=  3904 tokens median 43 max 199  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:26 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:26 | INFO     | pepbenchmark | Loaded official feature: label
+nc-cpp_pampa       ecfp_split   n=  6970 tokens median 60 max 110  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:27 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-29 11:05:27 | INFO     | pepbenchmark | Loaded official feature: label
+antimicrobial      hybrid_split n= 52941 tokens median 43 max 109  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:33 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-29 11:05:33 | INFO     | pepbenchmark | Loaded official feature: label
+nonfouling         hybrid_split n=  7200 tokens median 21 max 31  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:33 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-29 11:05:33 | INFO     | pepbenchmark | Loaded official feature: label
+hemolytic          hybrid_split n=  4306 tokens median 47 max 109  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:34 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-29 11:05:34 | INFO     | pepbenchmark | Loaded official feature: label
+hemolytic_hc50     hybrid_split n=  1926 tokens median 43 max 87  over 512: 0  peptides with unknown characters: 0
+2026-12-29 11:05:34 | INFO     | pepbenchmark | Loaded official feature: helm
+2026-12-29 11:05:34 | INFO     | pepbenchmark | Loaded official feature: label
+PEPTIDE1{[meA].[meA].A.[Me_dA].[Me_dA].V.Q}$PEPTIDE1,PEPTIDE1,1:R1-7:R2$$$

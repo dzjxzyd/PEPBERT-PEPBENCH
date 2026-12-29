@@ -1,0 +1,8 @@
+2026-12-29 11:05:24 | WARNING  | pepbenchmark | OGB not found. Using simple atom/bond encoders.
+peptide lengths 5 - 25 | padded to 109 tokens
+classification model parts ['helmbert', 'dropout', 'classifier']
+interaction path vs one peptide at a time, largest difference 0.0002719461917877197 | vs the encoder of the single-peptide path 0.0 | typical size 0.3463623523712158
+spread between peptides / size of the common part: 0.4271498918533325
+masks right: True
+PpI n 44148 mean 0.1667 files ['label.csv', 'pep_fasta.csv', 'prot_fasta.csv', 'protein_mmseqs_cold_split.json']
+PpI_ba n 1433 mean 5.8724 files ['label.csv', 'pep_fasta.csv', 'prot_fasta.csv', 'protein_mmseqs_cold_split.json']

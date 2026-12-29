@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_single.py", line 68, in run_one
+    r = runner.run(run_seed=42 + fold, fold_seed=fold, split_type="hybrid_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/plm_model.py", line 767, in run
+    model, tokenizer, dataset_builder, max_length, training_time = self.train_once(
+                                                                   ^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/plm_model.py", line 729, in train_once
+    trainer.train()
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/transformers/trainer.py", line 2245, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/transformers/trainer.py", line 2560, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/transformers/trainer.py", line 3782, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/accelerate/accelerator.py", line 2838, in backward
+    loss.backward(**kwargs)
+  File "/usr/local/lib/python3.12/dist-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py", line 979, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 44.47 GiB of which 25.25 MiB is free. Process 19473 has 30.00 MiB memory in use. Process 23890 has 920.00 MiB memory in use. Process 23849 has 916.00 MiB memory in use. Process 23819 has 832.00 MiB memory in use. Process 23901 has 912.00 MiB memory in use. Process 23826 has 930.00 MiB memory in use. Process 23785 has 916.00 MiB memory in use. Process 23846 has 896.00 MiB memory in use. Including non-PyTorch memory, this process has 886.00 MiB memory in use. Process 23905 has 932.00 MiB memory in use. Process 23800 has 916.00 MiB memory in use. Process 23756 has 658.00 MiB memory in use. Process 23730 has 978.00 MiB memory in use. Process 23926 has 936.00 MiB memory in use. Process 23931 has 914.00 MiB memory in use. Process 36634 has 944.00 MiB memory in use. Process 36716 has 768.00 MiB memory in use. Process 36731 has 942.00 MiB memory in use. Process 36658 has 906.00 MiB memory in use. Process 36737 has 948.00 MiB memory in use. Process 36719 has 904.00 MiB memory in use. Process 62892 has 5.13 GiB memory in use. Process 62900 has 7.62 GiB memory in use. Process 74067 has 1.79 GiB memory in use. Process 74073 has 1.72 GiB memory in use. Process 82423 has 3.15 GiB memory in use. Process 82414 has 3.30 GiB memory in use. Process 84934 has 1014.00 MiB memory in use. Process 84903 has 1.06 GiB memory in use. Process 84935 has 1.06 GiB memory in use. Process 84008 has 1.04 GiB memory in use. Of the allocated memory 328.09 MiB is allocated by PyTorch, and 39.91 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

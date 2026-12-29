@@ -1,0 +1,65 @@
+model,minus,group,mean difference,low 95%,high 95%,better on,of
+HELM-BERT,PepBERT-large-UniParc,22 classification,-0.3671,-1.9015,1.1833,9,22
+HELM-BERT,PepBERT-large-UniParc,4 regression,-0.0181,-0.0325,-0.0062,4,4
+HELM-BERT,ESM2-8M,22 classification,0.0817,-1.012,1.2386,10,22
+HELM-BERT,ESM2-8M,4 regression,-0.0108,-0.0313,0.0114,3,4
+PepBERT-large-UniParc,ESM2-8M,22 classification,0.4488,-0.5647,1.5814,13,22
+PepBERT-large-UniParc,ESM2-8M,4 regression,0.0073,-0.0075,0.026,1,4
+PepBERT-small-UniParc,ESM2-8M,22 classification,0.3433,-0.5299,1.2674,12,22
+PepBERT-small-UniParc,ESM2-8M,4 regression,0.0194,-0.0012,0.0416,1,4
+PepBERT-large-UniParc,PepBERT-small-UniParc,22 classification,0.1055,-0.9926,1.2054,13,22
+PepBERT-large-UniParc,PepBERT-small-UniParc,4 regression,-0.0121,-0.0232,-0.001,4,4
+PepBERT-large-UniParc,PepBERT-large-UniRef100,22 classification,1.1263,0.2013,2.2911,18,22
+PepBERT-large-UniParc,PepBERT-large-UniRef100,4 regression,-0.014,-0.0303,0.0011,4,4
+PepBERT-large-UniParc,PepBERT-large-UniRef90,22 classification,1.4547,0.4373,2.509,19,22
+PepBERT-large-UniParc,PepBERT-large-UniRef90,4 regression,0.0023,-0.016,0.0191,1,4
+PepBERT-large-UniParc,PepBERT-large-UniRef50,22 classification,1.6193,0.4535,2.7807,20,22
+PepBERT-large-UniParc,PepBERT-large-UniRef50,4 regression,-0.0087,-0.0217,0.0042,3,4
+PepBERT-small-UniParc,PepBERT-small-UniRef100,22 classification,1.5958,0.7276,2.5695,20,22
+PepBERT-small-UniParc,PepBERT-small-UniRef100,4 regression,-0.0059,-0.0213,0.0063,2,4
+PepBERT-small-UniParc,PepBERT-small-UniRef90,22 classification,0.9746,0.1241,1.9001,17,22
+PepBERT-small-UniParc,PepBERT-small-UniRef90,4 regression,0.0022,-0.012,0.0149,1,4
+PepBERT-small-UniParc,PepBERT-small-UniRef50,22 classification,1.2761,0.5033,2.0748,19,22
+PepBERT-small-UniParc,PepBERT-small-UniRef50,4 regression,0.0005,-0.0211,0.02,1,4
+PepLand,PepLand-frozen,22 classification,10.0973,7.7575,12.4608,22,22
+PepLand,PepLand-frozen,4 regression,-0.0304,-0.0496,-0.0119,4,4
+PepLand,ESM2-8M,22 classification,-5.2532,-7.7124,-3.2847,1,22
+PepLand,ESM2-8M,4 regression,0.0721,0.0421,0.0979,0,4
+PepLand,HELM-BERT,22 classification,-5.3349,-7.4377,-3.653,0,22
+PepLand,HELM-BERT,4 regression,0.0829,0.0519,0.114,0,4
+PepMNet,ESM2-8M,22 classification,-7.7063,-10.3238,-5.4182,1,22
+PepMNet,ESM2-8M,4 regression,0.118,0.0811,0.1548,0,4
+PepMNet,PepLand,22 classification,-2.4531,-4.3757,-0.774,6,22
+PepMNet,PepLand,4 regression,0.0459,-0.0058,0.0967,1,4
+PepBERT-large-UniParc,RF,22 classification,1.645,-0.0582,3.2104,15,22
+PepBERT-large-UniParc,RF,4 regression,-0.0422,-0.081,-0.0036,3,4
+PepBERT-small-UniParc,RF,22 classification,1.5395,0.2756,2.729,15,22
+PepBERT-small-UniParc,RF,4 regression,-0.0301,-0.0761,0.0103,3,4
+ESM2-8M,RF,22 classification,1.1962,-0.074,2.4261,13,22
+ESM2-8M,RF,4 regression,-0.0495,-0.0782,-0.0217,4,4
+HELM-BERT,RF,22 classification,1.2779,0.4817,2.0633,16,22
+HELM-BERT,RF,4 regression,-0.0603,-0.0987,-0.0197,4,4
+PepLand,RF,22 classification,-4.0571,-6.4728,-2.105,4,22
+PepLand,RF,4 regression,0.0226,-0.0045,0.0543,2,4
+HELM-BERT,XGBoost,4 modified classification,0.7292,-1.8572,2.5346,3,4
+HELM-BERT,RF,4 modified classification,0.9803,-1.2417,2.4987,3,4
+HELM-BERT,LightGBM,4 modified classification,1.003,-0.9635,2.4123,3,4
+HELM-BERT,PepLand,4 modified classification,9.5622,7.2327,12.8792,4,4
+PepLand,PepLand-frozen,4 modified classification,8.7208,5.4252,11.7743,4,4
+PepLand,RF,4 modified classification,-8.5819,-13.807,-5.1205,0,4
+HELM-BERT,XGBoost,modified permeability,-0.0395,-0.0702,-0.0075,1,1
+HELM-BERT,RF,modified permeability,0.0197,-0.0294,0.0689,0,1
+HELM-BERT,LightGBM,modified permeability,0.0142,-0.0275,0.0542,0,1
+HELM-BERT,PepLand,modified permeability,-0.0104,-0.042,0.0273,1,1
+PepLand,PepLand-frozen,modified permeability,-0.0429,-0.0741,-0.0067,1,1
+PepLand,RF,modified permeability,0.0302,-0.0169,0.0788,0,1
+PepBERT-large-UniParc,ESM2-8M,PpI,4.3233,-1.0525,9.6991,1,1
+HELM-BERT,ESM2-8M,PpI,-1.4225,-6.194,1.7113,0,1
+PepBERT-large-UniParc-protmean,ESM2-8M-protmean,PpI,-2.5011,-5.7425,1.3509,0,1
+HELM-BERT-protmean,ESM2-8M-protmean,PpI,-11.966,-14.1056,-9.6215,0,1
+HELM-BERT-protmean-lr2e-5,ESM2-8M-protmean,PpI,-11.457,-13.5016,-9.4887,0,1
+PepBERT-large-UniParc,ESM2-8M,PpI_ba,-0.0202,-0.0464,0.0008,1,1
+HELM-BERT,ESM2-8M,PpI_ba,0.0804,0.0323,0.1284,0,1
+PepBERT-large-UniParc-protmean,ESM2-8M-protmean,PpI_ba,-0.01,-0.0405,0.0205,1,1
+HELM-BERT-protmean,ESM2-8M-protmean,PpI_ba,0.0338,-0.0144,0.0867,0,1
+HELM-BERT-protmean-lr2e-5,ESM2-8M-protmean,PpI_ba,0.0268,0.0036,0.0484,0,1

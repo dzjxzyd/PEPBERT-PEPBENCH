@@ -1,0 +1,20 @@
+2026-12-28 22:28:59 | WARNING  | pepbenchmark | OGB not found. Using simple atom/bond encoders.
+W1228 22:28:59.696000 144178 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+2026-12-28 22:28:59 | INFO     | pepbenchmark | Loaded official feature: prot_fasta
+2026-12-28 22:28:59 | INFO     | pepbenchmark | Loaded official feature: pep_fasta
+2026-12-28 22:28:59 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 22:29:00 | WARNING  | pepbenchmark | [BUILD_PPI_MODEL] requested task_type=binary_classification but dataset metadata suggests DatasetType.BINARY_CLASSIFICATION
+2026-12-28 22:29:00 | INFO     | pepbenchmark | [PPI] Using device: cuda
+2026-12-28 22:29:00 | INFO     | pepbenchmark | [RUN] model=facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat | seed=45, fold=3, split=protein_mmseqs_cold_split
+2026-12-28 22:29:00 | INFO     | pepbenchmark | Set official split ===protein_mmseqs_cold_split=== with seed ====3=== successfully
+2026-12-28 22:29:00 | INFO     | pepbenchmark | [BUILD MODEL] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat
+2026-12-28 22:29:00 | INFO     | pepbenchmark | [TRAIN START] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat
+2026-12-28 22:33:45 | INFO     | pepbenchmark | [EPOCH 1] Train Loss: 0.4671, Val Loss: 0.4065
+2026-12-28 22:52:40 | INFO     | pepbenchmark | [EPOCH 5] Train Loss: 0.4567, Val Loss: 0.4072
+2026-12-28 23:04:06 | INFO     | pepbenchmark | [EARLY STOPPING] at epoch 8
+2026-12-28 23:04:06 | INFO     | pepbenchmark | [TRAIN DONE] facebook_esm2_t30_150M_UR50D_embedding_HELM-BERT_plm_concat in 2105.93s
+2026-12-28 23:04:26 | INFO     | pepbenchmark | [METRICS] train: {'accuracy': 0.8268255080588648, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.8268255080588648, 'macro-f1': 0.4526023445651507, 'weighted-f1': 0.7484463269874282, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.5712025649699544, 'avg-roc-auc': 0.5712025649699544, 'pr-auc': 0.2236809357153958, 'brier-score': 0.1423028788102637, 'log-loss': 0.45780426146844716}
+2026-12-28 23:04:28 | INFO     | pepbenchmark | [METRICS] valid: {'accuracy': 0.8602200889721376, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.8602200889721376, 'macro-f1': 0.46242920075519195, 'weighted-f1': 0.7955817764338915, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.5078226370466011, 'avg-roc-auc': 0.5078226370466011, 'pr-auc': 0.14148166497149597, 'brier-score': 0.12050222419799843, 'log-loss': 0.40554481795625497}
+2026-12-28 23:04:30 | INFO     | pepbenchmark | [METRICS] test: {'accuracy': 0.8612565445026178, 'balanced-accuracy': 0.5, 'precision': 0.0, 'recall': 0.0, 'specificity': np.float64(1.0), 'f1': 0.0, 'micro-f1': 0.8612565445026178, 'macro-f1': 0.46272855133614627, 'weighted-f1': 0.7970559863329431, 'mcc': 0.0, 'kappa': 0.0, 'g-mean': np.float64(0.0), 'roc-auc': 0.5102129176250559, 'avg-roc-auc': 0.5102129176250559, 'pr-auc': 0.14491175544198526, 'brier-score': 0.11978163618422641, 'log-loss': 0.4037793578774069}
+[done] HELM-BERT-protmean-lr2e-5 PpI fold3 roc-auc=0.5102 epochs=8 2131s
+[worker finished]

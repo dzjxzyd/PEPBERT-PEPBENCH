@@ -1,0 +1,145 @@
+group,rank,source,model,average
+22 classification,1,paper,ESM2-150M-F,81.5272727
+22 classification,2,paper,DPLM-650M,81.2090909
+22 classification,3,paper,DPLM-150M,80.9090909
+22 classification,4,ours,PepBERT-large-UniParc,80.7978086
+22 classification,5,ours,PepBERT-small-UniParc,80.6922907
+22 classification,6,paper,ESM2-150M,80.6454545
+22 classification,7,paper,ESM2-650M,80.6090909
+22 classification,8,paper,ESM2-35M,80.5636364
+22 classification,9,ours,HELM-BERT,80.4306733
+22 classification,10,ours,ESM2-8M,80.3489646
+22 classification,11,paper,ESM2-8M,80.3272727
+22 classification,12,ours,PepBERT-small-UniRef90,79.717725
+22 classification,13,ours,PepBERT-large-UniRef100,79.6715316
+22 classification,14,ours,PepBERT-small-UniRef50,79.4161948
+22 classification,15,ours,PepBERT-large-UniRef90,79.3431319
+22 classification,16,ours,PepBERT-large-UniRef50,79.1784734
+22 classification,17,paper,RF,79.1681818
+22 classification,18,ours,RF,79.1527891
+22 classification,19,ours,PepBERT-small-UniRef100,79.0964664
+22 classification,20,paper,LightGBM,78.4818182
+22 classification,21,paper,XGBoost,77.9681818
+22 classification,22,paper,ESM2-8M-S,77.1590909
+22 classification,23,paper,GradBoost,76.5409091
+22 classification,24,ours,PepLand,75.0957374
+22 classification,25,paper,AdaBoost,73.3136364
+22 classification,26,paper,ChemBERTa,73.1863636
+22 classification,27,ours,PepMNet,72.6426354
+22 classification,28,paper,GIN,69.5363636
+22 classification,29,paper,GCN,69.0818182
+22 classification,30,paper,ProtBERT,69.0363636
+22 classification,31,paper,GAT,66.0818182
+22 classification,32,ours,PepLand-frozen,64.9984347
+22 classification,33,paper,Pepland,63.9045455
+22 classification,34,paper,PeptideCLM,62.9363636
+22 classification,35,paper,PepDoRA,62.1363636
+4 regression,1,paper,ESM2-650M,0.46875
+4 regression,2,paper,ESM2-150M-F,0.48625
+4 regression,3,paper,ESM2-150M,0.48625
+4 regression,4,paper,ESM2-35M,0.49325
+4 regression,5,ours,HELM-BERT,0.4935835
+4 regression,6,paper,DPLM-650M,0.498
+4 regression,7,paper,ESM2-8M,0.503
+4 regression,8,paper,DPLM-150M,0.504
+4 regression,9,ours,ESM2-8M,0.5043992
+4 regression,10,ours,PepBERT-large-UniRef90,0.5093917
+4 regression,11,ours,PepBERT-large-UniParc,0.5117105
+4 regression,12,ours,PepBERT-large-UniRef50,0.5204188
+4 regression,13,ours,PepBERT-small-UniRef90,0.5216053
+4 regression,14,ours,PepBERT-small-UniRef50,0.523304
+4 regression,15,ours,PepBERT-small-UniParc,0.5238131
+4 regression,16,ours,PepBERT-large-UniRef100,0.5257156
+4 regression,17,paper,ESM2-8M-S,0.528
+4 regression,18,ours,PepBERT-small-UniRef100,0.5297174
+4 regression,19,ours,RF,0.5539194
+4 regression,20,paper,RF,0.55475
+4 regression,21,paper,LightGBM,0.55725
+4 regression,22,paper,ChemBERTa,0.562
+4 regression,23,paper,XGBoost,0.5695
+4 regression,24,ours,PepLand,0.5764857
+4 regression,25,paper,GIN,0.58275
+4 regression,26,paper,ProtBERT,0.5835
+4 regression,27,paper,GradBoost,0.58575
+4 regression,28,paper,PeptideCLM,0.587
+4 regression,29,paper,Pepland,0.595
+4 regression,30,paper,PepDoRA,0.597
+4 regression,31,paper,GAT,0.6055
+4 regression,32,ours,PepLand-frozen,0.6069228
+4 regression,33,ours,PepMNet,0.6223868
+4 regression,34,paper,GCN,0.632
+4 regression,35,paper,AdaBoost,0.63325
+4 modified classification,1,ours,HELM-BERT,96.6987999
+4 modified classification,2,paper,XGBoost,96.0
+4 modified classification,3,ours,XGBoost,95.9695869
+4 modified classification,4,paper,RF,95.875
+4 modified classification,5,ours,RF,95.7184965
+4 modified classification,6,ours,LightGBM,95.6957999
+4 modified classification,7,paper,LightGBM,95.675
+4 modified classification,8,paper,GradBoost,95.075
+4 modified classification,9,paper,AdaBoost,93.825
+4 modified classification,10,paper,GIN,89.325
+4 modified classification,11,paper,ChemBERTa,89.125
+4 modified classification,12,ours,PepLand,87.1366278
+4 modified classification,13,paper,GCN,86.875
+4 modified classification,14,paper,Pepland,84.8
+4 modified classification,15,paper,GAT,81.225
+4 modified classification,16,ours,PepLand-frozen,78.4157978
+4 modified classification,17,paper,PepDoRA,72.6
+4 modified classification,18,paper,PeptideCLM,70.3
+modified permeability,1,ours,RF,0.645703
+modified permeability,2,paper,RF,0.649
+modified permeability,3,paper,LightGBM,0.651
+modified permeability,4,ours,LightGBM,0.6512143
+modified permeability,5,ours,HELM-BERT,0.6654368
+modified permeability,6,ours,PepLand,0.6758753
+modified permeability,7,paper,GradBoost,0.683
+modified permeability,8,paper,GIN,0.701
+modified permeability,9,ours,XGBoost,0.7049037
+modified permeability,10,paper,XGBoost,0.705
+modified permeability,11,paper,ChemBERTa,0.712
+modified permeability,12,ours,PepLand-frozen,0.7187848
+modified permeability,13,paper,Pepland,0.742
+modified permeability,14,paper,GCN,0.754
+modified permeability,15,paper,GAT,0.767
+modified permeability,16,paper,PeptideCLM,0.822
+modified permeability,17,paper,AdaBoost,0.829
+modified permeability,18,paper,PepDoRA,0.879
+PpI,1,ours,ESM2-8M-protmean,62.5988871
+PpI,2,paper,GIN,61.3
+PpI,3,paper,ESM2-8M,60.2
+PpI,4,ours,PepBERT-large-UniParc-protmean,60.0977932
+PpI,5,paper,Pepland,59.6
+PpI,6,paper,PepDoRA,59.4
+PpI,7,paper,ESM2-35M,57.6
+PpI,8,ours,PepBERT-large-UniParc,56.0178511
+PpI,9,paper,ESM2-150M-F,56.0
+PpI,10,paper,ESM2-150M,55.4
+PpI,11,paper,ECFP4,54.4
+PpI,12,paper,ECFP6,53.7
+PpI,13,paper,ChemBERTa,52.0
+PpI,14,paper,ESM2-650M,51.9
+PpI,15,ours,ESM2-8M,51.6945315
+PpI,16,paper,PeptideCLM,51.4
+PpI,17,ours,HELM-BERT-protmean-lr2e-5,51.1418903
+PpI,18,ours,HELM-BERT-protmean,50.632921
+PpI,19,ours,HELM-BERT,50.2720371
+PpI_ba,1,ours,PepBERT-large-UniParc-protmean,1.0236772
+PpI_ba,2,ours,PepBERT-large-UniParc,1.0325425
+PpI_ba,3,ours,ESM2-8M-protmean,1.0336649
+PpI_ba,4,paper,ChemBERTa,1.034
+PpI_ba,5,paper,ESM2-150M-F,1.038
+PpI_ba,6,paper,ECFP4,1.043
+PpI_ba,7,paper,ECFP6,1.043
+PpI_ba,8,paper,ESM2-650M,1.051
+PpI_ba,9,ours,ESM2-8M,1.0527596
+PpI_ba,10,paper,ESM2-35M,1.056
+PpI_ba,11,ours,HELM-BERT-protmean-lr2e-5,1.0604765
+PpI_ba,12,paper,ESM2-8M,1.061
+PpI_ba,13,ours,HELM-BERT-protmean,1.0674603
+PpI_ba,14,paper,ESM2-150M,1.079
+PpI_ba,15,paper,PepDoRA,1.084
+PpI_ba,16,paper,PeptideCLM,1.128
+PpI_ba,17,ours,HELM-BERT,1.1331329
+PpI_ba,18,paper,Pepland,1.176
+PpI_ba,19,paper,GIN,1.189

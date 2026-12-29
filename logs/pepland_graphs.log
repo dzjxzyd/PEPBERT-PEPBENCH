@@ -1,0 +1,14 @@
+111522 distinct SMILES
+0 5 s, failed 0
+10000 54 s, failed 0
+20000 123 s, failed 0
+30000 176 s, failed 0
+40000 291 s, failed 0
+50000 412 s, failed 0
+60000 541 s, failed 0
+70000 669 s, failed 0
+80000 794 s, failed 0
+90000 904 s, failed 0
+100000 991 s, failed 0
+110000 1036 s, failed 0
+done 111522 ok, 0 failed [] 1049 s

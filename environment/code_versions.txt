@@ -1,0 +1,3 @@
+PepBenchmark https://github.com/ZGCI-AI4S-Pep/PepBenchmark 2fdb73230d1cb3751355eb31b0bb46d8ab065229 2026-09-26 20:28:43 +0800
+PepLand https://github.com/zhangruochi/pepland 875dca817a0be6bc1f6a3322d42142a5f4438706 2026-10-08 13:52:00 +0800
+PepLand archive sha256 77559c477d0f3673ec79c5327b4c050ab266bdc406ccfa43f311b4c2e024ea03  third_party/pepland/src.tgz

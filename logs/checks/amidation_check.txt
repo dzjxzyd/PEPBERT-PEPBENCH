@@ -1,0 +1,12 @@
+nc-antibacterial: plain natural linear peptides 0.20 of all (pos 0.00, neg 0.40) | amidated end: pos 0.86 neg 0.13
+   ROC-AUC on the paper's test splits from one feature: amidated end 86.9, any non-standard unit 71.0, cyclic/bridged 45.8
+   most common non-standard units: [('am', 820), ('ac', 272), ('[gGlu]', 57), ('[dK]', 50), ('[dL]', 43), ('[meL]', 32), ('[dY]', 32), ('[dA]', 31)]
+nc-antifungal: plain natural linear peptides 0.22 of all (pos 0.00, neg 0.43) | amidated end: pos 0.85 neg 0.14
+   ROC-AUC on the paper's test splits from one feature: amidated end 89.7, any non-standard unit 73.6, cyclic/bridged 43.7
+   most common non-standard units: [('am', 201), ('ac', 58), ('[dY]', 25), ('[dK]', 18), ('[gGlu]', 12), ('[meL]', 11), ('[dL]', 10), ('[dP]', 8)]
+nc-antimicrobial: plain natural linear peptides 0.22 of all (pos 0.00, neg 0.44) | amidated end: pos 0.93 neg 0.16
+   ROC-AUC on the paper's test splits from one feature: amidated end 85.5, any non-standard unit 72.7, cyclic/bridged 46.4
+   most common non-standard units: [('am', 1365), ('ac', 362), ('[dK]', 164), ('[dL]', 131), ('[gGlu]', 89), ('[dA]', 67), ('[dW]', 55), ('[dF]', 44)]
+nc-hemolytic: plain natural linear peptides 0.21 of all (pos 0.00, neg 0.44) | amidated end: pos 0.86 neg 0.16
+   ROC-AUC on the paper's test splits from one feature: amidated end 84.7, any non-standard unit 73.5, cyclic/bridged 48.4
+   most common non-standard units: [('am', 2027), ('ac', 533), ('[gGlu]', 374), ('[dK]', 209), ('[dL]', 149), ('[dA]', 86), ('[dF]', 62), ('[dW]', 59)]

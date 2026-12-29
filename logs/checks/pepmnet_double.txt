@@ -1,0 +1,2 @@
+torch.float32 max diff 6.6e-03 at peptide length 37 | relative 3.9e-03
+torch.float64 max diff 3.6e-15 at peptide length 26 | relative 4.5e-15

@@ -1,0 +1,27 @@
+1970 single-peptide runs, 1765 with saved predictions
+1. score differs from the saved predictions: 0 []
+   predictions that are not finite: 0; almost constant predictions (std < 0.01): 18
+      PepBERT-large-UniRef50/antiaging/fold 1 0.691
+      PepBERT-small-UniRef100/antiaging/fold 3 0.613
+      PepBERT-small-UniRef50/antiaging/fold 1 0.582
+      PepBERT-small-UniRef50/antiaging/fold 4 0.535
+      PepLand-frozen/antiaging/fold 0 0.654
+      PepLand-frozen/antiaging/fold 2 0.567
+      PepLand-frozen/neurotoxin/fold 1 0.53
+      PepLand-frozen/neurotoxin/fold 3 0.614
+      PepLand-frozen/neurotoxin/fold 4 0.549
+      PepLand-frozen/quorum_sensing/fold 4 0.497
+      PepLand-frozen/toxicity/fold 0 0.532
+      PepLand-frozen/toxicity/fold 1 0.556
+      PepLand-frozen/toxicity/fold 2 0.514
+      PepLand-frozen/toxicity/fold 3 0.497
+      PepLand-frozen/toxicity/fold 4 0.576
+      PepMNet/antiaging/fold 1 0.424
+      PepMNet/antiaging/fold 4 0.508
+      PepMNet/ttca/fold 1 0.387
+2. test sets that are not the same for all models: 0 []
+3. attempts that ended in an error: 168; without a later result: 0 []
+   kinds of error: {'torch.OutOfMemoryError': 168}
+4. model and data set pairs: 394; with other than five runs: []
+   {'no predictions saved: LightGBM': 25, 'no predictions saved: RF': 155, 'no predictions saved: XGBoost': 25}
+interaction runs: {'ESM2-8M': 10, 'PepBERT-large-UniParc': 10, 'ESM2-8M-protmean': 10, 'HELM-BERT-protmean': 10, 'HELM-BERT': 10, 'PepBERT-large-UniParc-protmean': 10, 'HELM-BERT-protmean-lr2e-5': 10}

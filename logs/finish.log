@@ -1,0 +1,4 @@
+19:53:49 scheduler started: HELM-BERT 107/155, PepLand 5/155, PepBERT-small-UniParc rerun 0/130
+20:08:50 HELM-BERT complete, two more PepLand workers
+21:08:37 single-peptide part over (HELM-BERT 155, PepLand 155, PepBERT-small-UniParc 130); interaction sets, pass 1
+22:25:02 FINISHED: HELM-BERT 155, PepLand 155, PepBERT-small-UniParc 130, interaction 10 10 10 10

@@ -1,0 +1,355 @@
+2026-12-28 16:38:18 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:38:18 | INFO     | pepbenchmark | Loaded official feature: label
+[W1228 16:38:35.234129853 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 106954752 bytes (free: 100728832, total: 47751888896).
+[W1228 16:38:36.516671858 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 109051904 bytes (free: 86048768, total: 47751888896).
+[W1228 16:38:36.765613389 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 115343360 bytes (free: 117506048, total: 47751888896).
+[W1228 16:38:52.217466023 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 6356992, total: 47751888896).
+[W1228 16:39:10.499337915 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 6356992, total: 47751888896).
+[W1228 16:39:10.580427661 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 153092096 bytes (free: 92340224, total: 47751888896).
+[W1228 16:39:10.098916320 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 106954752 bytes (free: 46202880, total: 47751888896).
+[W1228 16:39:11.267875318 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 109051904 bytes (free: 71368704, total: 47751888896).
+[W1228 16:39:11.311207342 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 159383552 bytes (free: 107020288, total: 47751888896).
+[W1228 16:39:13.021350419 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 109051904 bytes (free: 6356992, total: 47751888896).
+[W1228 16:39:13.311990975 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 161480704 bytes (free: 21037056, total: 47751888896).
+[W1228 16:39:15.312576113 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 12648448, total: 47751888896).
+[W1228 16:39:17.010466353 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 165675008 bytes (free: 12648448, total: 47751888896).
+[W1228 16:39:19.029962043 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 77660160, total: 47751888896).
+[W1228 16:39:19.116701656 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 73465856, total: 47751888896).
+[W1228 16:39:20.181527696 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 6356992, total: 47751888896).
+[W1228 16:39:21.471634543 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 14745600, total: 47751888896).
+[W1228 16:39:21.556475611 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 163577856 bytes (free: 10551296, total: 47751888896).
+[W1228 16:39:22.641105119 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 113246208 bytes (free: 73465856, total: 47751888896).
+[W1228 16:39:23.511601288 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 115343360 bytes (free: 39911424, total: 47751888896).
+[W1228 16:39:23.567856667 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 169869312 bytes (free: 83951616, total: 47751888896).
+[W1228 16:39:23.831633889 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 90243072, total: 47751888896).
+2026-12-28 16:39:25 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen antimicrobial fold1 roc-auc=0.7879 epochs=23 251s lost=0
+2026-12-28 16:42:29 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antimicrobial fold2 roc-auc=0.7980 epochs=14 98s lost=0
+2026-12-28 16:44:06 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antimicrobial fold3 roc-auc=0.7855 epochs=17 120s lost=0
+2026-12-28 16:46:07 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen antimicrobial fold4 roc-auc=0.7948 epochs=26 186s lost=0
+2026-12-28 16:49:13 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:49:13 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:49:25 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen neuropeptide fold0 roc-auc=0.6686 epochs=10 24s lost=0
+2026-12-28 16:49:37 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen neuropeptide fold2 roc-auc=0.6864 epochs=15 18s lost=0
+2026-12-28 16:49:55 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:49:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:50:04 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antiviral fold0 roc-auc=0.6267 epochs=9 20s lost=0
+2026-12-28 16:50:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antiviral fold2 roc-auc=0.6229 epochs=6 7s lost=0
+2026-12-28 16:50:22 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antiviral fold3 roc-auc=0.6498 epochs=10 11s lost=0
+2026-12-28 16:50:33 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:50:33 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:50:41 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antiinflamatory fold0 roc-auc=0.6858 epochs=24 35s lost=0
+2026-12-28 16:51:08 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antiinflamatory fold2 roc-auc=0.6553 epochs=28 29s lost=0
+2026-12-28 16:51:36 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:51:36 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:51:44 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen nonfouling fold0 roc-auc=0.7567 epochs=18 25s lost=0
+2026-12-28 16:52:01 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen nonfouling fold1 roc-auc=0.7376 epochs=27 26s lost=0
+2026-12-28 16:52:27 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen nonfouling fold3 roc-auc=0.7388 epochs=25 24s lost=0
+2026-12-28 16:52:51 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:52:51 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:52:59 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====1=== successfully
+[done] PepLand-frozen nc-cpp_pampa fold1 mae=0.7098 epochs=11 17s lost=0
+2026-12-28 16:53:08 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====3=== successfully
+[done] PepLand-frozen nc-cpp_pampa fold3 mae=0.7455 epochs=8 7s lost=0
+2026-12-28 16:53:14 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:53:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:53:23 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antiparasitic fold0 roc-auc=0.6620 epochs=12 21s lost=0
+2026-12-28 16:53:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antiparasitic fold2 roc-auc=0.6586 epochs=21 19s lost=0
+2026-12-28 16:53:55 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:53:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:54:01 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen hemolytic fold0 roc-auc=0.5999 epochs=7 11s lost=0
+2026-12-28 16:54:05 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen hemolytic fold1 roc-auc=0.6604 epochs=7 4s lost=0
+2026-12-28 16:54:10 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen hemolytic fold3 roc-auc=0.6080 epochs=7 5s lost=0
+2026-12-28 16:54:14 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen hemolytic fold4 roc-auc=0.6520 epochs=15 9s lost=0
+2026-12-28 16:54:23 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:54:23 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:54:31 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen toxicity fold1 roc-auc=0.5563 epochs=9 12s lost=0
+2026-12-28 16:54:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen toxicity fold2 roc-auc=0.5141 epochs=7 4s lost=0
+2026-12-28 16:54:39 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen toxicity fold4 roc-auc=0.5756 epochs=14 8s lost=0
+2026-12-28 16:54:47 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:54:47 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:54:53 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====1=== successfully
+[done] PepLand-frozen nc-hemolytic fold1 roc-auc=0.8312 epochs=21 17s lost=0
+2026-12-28 16:55:05 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====3=== successfully
+[done] PepLand-frozen nc-hemolytic fold3 roc-auc=0.8411 epochs=11 6s lost=0
+2026-12-28 16:55:10 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====4=== successfully
+[done] PepLand-frozen nc-hemolytic fold4 roc-auc=0.7657 epochs=7 4s lost=0
+2026-12-28 16:55:14 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:55:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:55:19 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen ace_inhibitory fold1 roc-auc=0.7635 epochs=26 18s lost=0
+2026-12-28 16:55:32 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen ace_inhibitory fold3 roc-auc=0.7828 epochs=16 7s lost=0
+2026-12-28 16:55:39 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:55:39 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:55:45 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antimicrobial_E_coli_mic fold0 mae=0.6728 epochs=22 13s lost=0
+2026-12-28 16:55:52 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antimicrobial_E_coli_mic fold3 mae=0.6675 epochs=11 4s lost=0
+2026-12-28 16:55:56 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:55:56 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:03 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen neurotoxin fold1 roc-auc=0.5298 epochs=15 12s lost=0
+2026-12-28 16:56:09 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen neurotoxin fold3 roc-auc=0.6137 epochs=9 3s lost=0
+2026-12-28 16:56:11 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:56:11 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antidiabetic fold0 roc-auc=0.5941 epochs=6 5s lost=0
+2026-12-28 16:56:17 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antidiabetic fold2 roc-auc=0.6426 epochs=24 5s lost=0
+2026-12-28 16:56:22 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:56:22 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:27 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen antimicrobial_S_aureus_mic fold1 mae=0.6739 epochs=10 7s lost=0
+2026-12-28 16:56:29 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antimicrobial_S_aureus_mic fold3 mae=0.6537 epochs=14 3s lost=0
+2026-12-28 16:56:33 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:56:33 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:37 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen allergen fold0 roc-auc=0.7035 epochs=12 8s lost=0
+2026-12-28 16:56:40 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen allergen fold3 roc-auc=0.6780 epochs=7 2s lost=0
+2026-12-28 16:56:42 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:56:42 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:46 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====0=== successfully
+[done] PepLand-frozen nc-antimicrobial fold0 roc-auc=0.8067 epochs=12 8s lost=0
+2026-12-28 16:56:50 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====3=== successfully
+[done] PepLand-frozen nc-antimicrobial fold3 roc-auc=0.7530 epochs=9 2s lost=0
+2026-12-28 16:56:52 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====4=== successfully
+[done] PepLand-frozen nc-antimicrobial fold4 roc-auc=0.7793 epochs=10 3s lost=0
+2026-12-28 16:56:55 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:56:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:56:59 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen cpp fold0 roc-auc=0.5240 epochs=6 6s lost=0
+2026-12-28 16:57:00 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen cpp fold2 roc-auc=0.4790 epochs=10 2s lost=0
+2026-12-28 16:57:03 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen cpp fold4 roc-auc=0.5890 epochs=17 4s lost=0
+2026-12-28 16:57:07 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:07 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:11 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen antioxidant fold1 roc-auc=0.6214 epochs=18 8s lost=0
+2026-12-28 16:57:15 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:15 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:18 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen hemolytic_hc50 fold0 mae=0.5176 epochs=21 8s lost=0
+2026-12-28 16:57:23 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen hemolytic_hc50 fold2 mae=0.5154 epochs=25 4s lost=0
+2026-12-28 16:57:27 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:27 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:30 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====0=== successfully
+[done] PepLand-frozen nc-antibacterial fold0 roc-auc=0.7734 epochs=12 6s lost=0
+2026-12-28 16:57:33 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====2=== successfully
+[done] PepLand-frozen nc-antibacterial fold2 roc-auc=0.7725 epochs=8 1s lost=0
+2026-12-28 16:57:34 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====4=== successfully
+[done] PepLand-frozen nc-antibacterial fold4 roc-auc=0.8229 epochs=13 2s lost=0
+2026-12-28 16:57:36 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:36 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:39 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen antimicrobial_P_aeruginosa_mic fold1 mae=0.5524 epochs=8 4s lost=0
+2026-12-28 16:57:40 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antimicrobial_P_aeruginosa_mic fold3 mae=0.5838 epochs=6 1s lost=0
+2026-12-28 16:57:41 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen antimicrobial_P_aeruginosa_mic fold4 mae=0.5822 epochs=6 1s lost=0
+2026-12-28 16:57:42 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:42 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:45 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen dppiv_inhibitors fold0 roc-auc=0.6713 epochs=13 5s lost=0
+2026-12-28 16:57:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen dppiv_inhibitors fold2 roc-auc=0.6449 epochs=6 1s lost=0
+2026-12-28 16:57:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen dppiv_inhibitors fold4 roc-auc=0.5797 epochs=8 1s lost=0
+2026-12-28 16:57:48 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:48 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:57:51 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen ttca fold0 roc-auc=0.6194 epochs=22 6s lost=0
+2026-12-28 16:57:54 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen ttca fold2 roc-auc=0.6358 epochs=7 1s lost=0
+2026-12-28 16:57:55 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen ttca fold3 roc-auc=0.7633 epochs=28 3s lost=0
+2026-12-28 16:57:58 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:57:58 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:58:01 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen bbp fold0 roc-auc=0.5525 epochs=13 4s lost=0
+2026-12-28 16:58:02 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen bbp fold1 roc-auc=0.5756 epochs=7 1s lost=0
+2026-12-28 16:58:02 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen bbp fold2 roc-auc=0.6098 epochs=14 1s lost=0
+2026-12-28 16:58:04 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen bbp fold4 roc-auc=0.6725 epochs=18 1s lost=0
+2026-12-28 16:58:05 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:58:05 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:58:08 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand-frozen antiaging fold0 roc-auc=0.6542 epochs=8 3s lost=0
+2026-12-28 16:58:08 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand-frozen antiaging fold2 roc-auc=0.5665 epochs=7 0s lost=0
+2026-12-28 16:58:09 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand-frozen antiaging fold3 roc-auc=0.4662 epochs=49 3s lost=0
+2026-12-28 16:58:12 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:58:12 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:58:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand-frozen quorum_sensing fold1 roc-auc=0.4848 epochs=9 3s lost=0
+2026-12-28 16:58:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand-frozen quorum_sensing fold4 roc-auc=0.4966 epochs=6 0s lost=0
+2026-12-28 16:58:16 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:58:16 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:58:18 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====1=== successfully
+[done] PepLand-frozen nc-antifungal fold1 roc-auc=0.8409 epochs=6 3s lost=0
+2026-12-28 16:58:18 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====3=== successfully
+[done] PepLand-frozen nc-antifungal fold3 roc-auc=0.7857 epochs=22 1s lost=0
+2026-12-28 16:58:20 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 16:58:20 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:58:25 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand antimicrobial fold1 roc-auc=0.9077 epochs=24 5695s lost=0
+2026-12-28 18:33:14 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand antimicrobial fold2 roc-auc=0.8954 epochs=14 1715s lost=0
+2026-12-28 19:01:49 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand antimicrobial fold4 roc-auc=0.8885 epochs=15 1777s lost=0
+2026-12-28 19:31:27 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 19:31:27 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 19:31:31 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand antibacterial fold0 roc-auc=0.8993 epochs=23 1808s lost=0
+2026-12-28 20:01:35 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand antibacterial fold2 roc-auc=0.9097 epochs=30 1600s lost=0
+2026-12-28 20:28:15 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:28:15 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:28:18 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand anticancer fold3 roc-auc=0.8429 epochs=11 199s lost=0
+2026-12-28 20:31:34 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:31:34 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:31:37 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand neuropeptide fold0 roc-auc=0.8011 epochs=12 129s lost=0
+2026-12-28 20:33:43 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand neuropeptide fold2 roc-auc=0.8214 epochs=23 225s lost=0
+2026-12-28 20:37:28 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:37:28 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:37:32 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand antiviral fold4 roc-auc=0.8194 epochs=16 158s lost=0
+2026-12-28 20:40:07 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:40:07 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:40:10 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand antiinflamatory fold3 roc-auc=0.7040 epochs=11 90s lost=0
+2026-12-28 20:41:36 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:41:36 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:41:39 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand nonfouling fold1 roc-auc=0.7574 epochs=16 73s lost=0
+2026-12-28 20:42:49 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:42:49 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:42:52 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====0=== successfully
+[done] PepLand nc-cpp_pampa fold0 mae=0.6345 epochs=25 97s lost=0
+2026-12-28 20:44:26 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:44:26 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:44:29 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand antiparasitic fold1 roc-auc=0.8658 epochs=17 172s lost=0
+2026-12-28 20:47:19 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:47:19 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:47:22 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand hemolytic fold0 roc-auc=0.7966 epochs=16 114s lost=0
+2026-12-28 20:49:13 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand hemolytic fold3 roc-auc=0.8064 epochs=15 102s lost=0
+2026-12-28 20:50:55 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:50:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:50:58 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand toxicity fold2 roc-auc=0.5225 epochs=14 140s lost=0
+2026-12-28 20:53:14 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:53:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:53:18 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====2=== successfully
+[done] PepLand nc-hemolytic fold2 roc-auc=0.8929 epochs=10 54s lost=0
+2026-12-28 20:54:08 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:54:08 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:54:11 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand ace_inhibitory fold1 roc-auc=0.7822 epochs=15 36s lost=0
+2026-12-28 20:54:44 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:54:44 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:54:46 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand antimicrobial_E_coli_mic fold1 mae=0.6079 epochs=14 50s lost=0
+2026-12-28 20:55:33 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand antimicrobial_E_coli_mic fold3 mae=0.6009 epochs=18 101s lost=0
+2026-12-28 20:57:15 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:57:15 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:57:18 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand neurotoxin fold3 roc-auc=0.6118 epochs=8 62s lost=0
+2026-12-28 20:58:16 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:58:16 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:58:19 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand antidiabetic fold2 roc-auc=0.7173 epochs=17 47s lost=0
+2026-12-28 20:59:04 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 20:59:04 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 20:59:07 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepLand antimicrobial_S_aureus_mic fold0 mae=0.6579 epochs=12 43s lost=0
+2026-12-28 20:59:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand antimicrobial_S_aureus_mic fold4 mae=0.5912 epochs=21 79s lost=0
+2026-12-28 21:01:06 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:01:06 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:01:08 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand allergen fold2 roc-auc=0.8634 epochs=40 109s lost=0
+2026-12-28 21:02:55 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:02:55 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:02:57 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====4=== successfully
+[done] PepLand nc-antimicrobial fold4 roc-auc=0.9076 epochs=14 40s lost=0
+2026-12-28 21:03:35 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:03:35 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:03:37 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand cpp fold3 roc-auc=0.7960 epochs=21 52s lost=0
+2026-12-28 21:04:27 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:04:27 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:04:29 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand antioxidant fold2 roc-auc=0.5986 epochs=19 25s lost=0
+2026-12-28 21:04:51 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:04:51 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:04:54 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand hemolytic_hc50 fold3 mae=0.5838 epochs=15 39s lost=0
+2026-12-28 21:05:30 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:05:30 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:05:33 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====1=== successfully
+[done] PepLand nc-antibacterial fold1 roc-auc=0.9095 epochs=21 41s lost=0
+2026-12-28 21:06:11 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====4=== successfully
+[done] PepLand nc-antibacterial fold4 roc-auc=0.9245 epochs=20 37s lost=0
+2026-12-28 21:06:48 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:06:48 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:06:50 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepLand antimicrobial_P_aeruginosa_mic fold3 mae=0.5455 epochs=14 29s lost=0
+2026-12-28 21:07:17 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:07:17 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:07:19 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand dppiv_inhibitors fold2 roc-auc=0.7854 epochs=24 17s lost=0
+2026-12-28 21:07:33 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:07:33 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:07:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepLand ttca fold2 roc-auc=0.8398 epochs=35 27s lost=0
+2026-12-28 21:08:00 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:08:00 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:08:02 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepLand bbp fold4 roc-auc=0.7946 epochs=27 14s lost=0
+2026-12-28 21:08:14 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:08:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:08:17 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepLand quorum_sensing fold1 roc-auc=0.6869 epochs=32 12s lost=0
+2026-12-28 21:08:26 | INFO     | pepbenchmark | Loaded official feature: smiles
+2026-12-28 21:08:26 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 21:08:28 | INFO     | pepbenchmark | Set official split ===ecfp_split=== with seed ====2=== successfully
+[done] PepLand nc-antifungal fold2 roc-auc=0.7225 epochs=15 7s lost=0
+[worker finished]

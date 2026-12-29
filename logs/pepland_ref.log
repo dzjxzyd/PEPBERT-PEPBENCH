@@ -1,0 +1,5 @@
+loading model from : /workspace/pepbert_eval/third_party/pepland/src/inference/cpkt/model
+Warning Unfound fragments CCCCC(N)=S
+Warning Unfound fragments CCCCC(N)=S
+Warning Unfound fragments CCCCC(N)=S
+reference saved: 60 peptides, embedding (60, 300) | act ReLU() | depth 5 | view apj | heads {'aba': 4, 'prp': 4, 'ajp': 4, 'pja': 4} | M params 3.13

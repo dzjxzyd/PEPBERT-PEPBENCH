@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_single.py", line 68, in run_one
+    r = runner.run(run_seed=42 + fold, fold_seed=fold, split_type="hybrid_split")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/plm_model.py", line 767, in run
+    model, tokenizer, dataset_builder, max_length, training_time = self.train_once(
+                                                                   ^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/bench/repo/src/pepbenchmark/model/plm_model.py", line 729, in train_once
+    trainer.train()
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/transformers/trainer.py", line 2245, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/venv/lib/python3.12/site-packages/transformers/trainer.py", line 2721, in _inner_training_loop
+    if not os.path.samefile(checkpoint, self.state.best_model_checkpoint):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 113, in samefile
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pepbert_eval/tmp/PepBERT-small-UniParc__antibacterial__1/antibacterial/PepBERT-small-UniParc/hybrid_split/fold_1_seed_43/checkpoint-358'

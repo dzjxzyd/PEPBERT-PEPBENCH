@@ -1,0 +1,166 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.pb{max-width:1160px;margin:0 auto;font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);line-height:1.65;color:var(--color-fg)}
+.pb-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title)*1.35);line-height:1.25;margin:0 0 var(--cds-gap-md)}
+.pb-lead{font-size:var(--cds-font-size-heading);line-height:1.6;max-width:46em;margin:0 0 var(--cds-gap-md)}
+.pb-h2{font-size:var(--cds-font-size-title);font-weight:var(--cds-font-weight-medium);margin:calc(var(--cds-gap-xl)*1.6) 0 var(--cds-gap-xs);line-height:1.3}
+.pb-p{max-width:52em;margin:0 0 var(--cds-gap-md)}
+.pb-muted{color:var(--color-fg-muted)}
+.pb-legend{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 var(--cds-gap-md);padding:0;list-style:none;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.pb-legend li{display:flex;align-items:center;gap:7px}
+.pb-dot{width:10px;height:10px;border-radius:50%;flex:none}
+.pb-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:var(--cds-gap-lg);align-items:start}
+.pb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.pb-h3{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;line-height:1.4}
+.pb-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:2px 0 var(--cds-gap-sm)}
+.pb-t{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.pb-t th{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);text-align:left;padding:4px 6px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.pb-t td{padding:3px 6px;vertical-align:middle;line-height:1.4}
+.pb-rank td{border-bottom:1px solid color-mix(in srgb,var(--color-border-line) 45%,transparent)}
+.pb-rank .r,.pb-rank .v,.pb-rank .s{text-align:right;white-space:nowrap}
+.pb-rank .r,.pb-rank .s{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.pb-rank .plot{width:34%;min-width:84px}
+.pb-rank .pepbert td{font-weight:var(--cds-font-weight-medium)}
+.pb-rank .paper .m{color:var(--color-fg-muted)}
+.pb-track{position:relative;height:14px;margin:0 6px}
+.pb-track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--cds-chart-grid)}
+.pb-track i{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%}
+.pb-fr td{border-bottom:1px solid color-mix(in srgb,var(--color-border-line) 45%,transparent);padding-top:6px;padding-bottom:6px}
+.pb-fr .plot{width:34%;min-width:130px}
+.pb-fr .v{white-space:nowrap}
+.pb-iv{position:relative;height:18px;margin:0 6px}
+.pb-iv .z{position:absolute;top:-6px;bottom:-6px;border-left:1px dashed var(--cds-chart-reference)}
+.pb-iv .l{position:absolute;top:50%;height:3px;margin-top:-1.5px;border-radius:2px}
+.pb-iv .d{position:absolute;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%}
+.pb-tag{white-space:nowrap}
+.pb-tag.no{color:var(--color-fg-muted)}
+.pb-scroll{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
+.pb-w th,.pb-w td{white-space:nowrap;padding:5px 9px}
+.pb-w thead th{vertical-align:bottom;white-space:normal;min-width:98px;max-width:130px;line-height:1.3;text-align:right}
+.pb-w thead th.paper{font-weight:400}
+.pb-w thead th:first-child,.pb-w td:first-child{position:sticky;left:0;background:var(--color-panel);z-index:1;text-align:left;border-right:1px solid var(--color-border-line);max-width:none}
+.pb-w td{text-align:right;border-bottom:1px solid color-mix(in srgb,var(--color-border-line) 45%,transparent)}
+.pb-w td .en{display:block;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.2}
+.pb-w td.b,.pb-w th.b{text-align:left}
+.pb-w .grp th{text-align:left;white-space:nowrap;padding-top:14px;color:var(--color-fg);max-width:none}
+.pb-w.compact .x{display:none}
+.pb-check{display:inline-flex;align-items:center;gap:8px;margin:0 0 var(--cds-gap-sm);cursor:pointer}
+.pb-note{border-left:3px solid var(--color-warn);padding:2px 0 2px 14px;max-width:52em;margin:0 0 var(--cds-gap-md)}
+.pb-det{margin-top:calc(var(--cds-gap-xl)*1.6);border-top:1px solid var(--color-border-line);padding-top:var(--cds-gap-md)}
+.pb-det summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.pb-det ul{padding-left:1.3em;max-width:54em}
+.pb-det li{margin:6px 0}
+.pb b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+@media (max-width:620px){.pb-rank .s,.pb-rank th.s,.pb-fr .w{display:none}.pb-card{padding:var(--cds-pad-md)}.pb-fr .plot{min-width:84px}.pb-fr .m{overflow-wrap:anywhere;font-size:var(--cds-font-size-caption)}.pb-fr .pb-tag{white-space:normal;min-width:3.2em}.pb-t td,.pb-t th{padding-left:4px;padding-right:4px}.pb-w td,.pb-w th{padding-left:8px;padding-right:8px}}
+@media print{.pb-scroll{overflow:visible}.pb-w th,.pb-w td{padding:3px 5px}}
+</style>
+<div class="pb" lang="zh-CN">
+<h1 class="pb-title" id="top">多肽模型在 PepBenchmark 上的对比</h1>
+<p class="pb-lead">在 22 个天然肽分类数据集上，PepBERT 的 UniParc 版平均 @large_cls@ 分（大模型）和 @small_cls@ 分（小模型），与 ESM2-650M（@esm650_cls@）、HELM-BERT（@helm_cls@）在同一水平，论文里最好的 ESM2-150M-F 是 @best_cls@。在 4 个预测具体数值的数据集上，PepBERT 的误差（@large_reg@）比 ESM2-650M（@esm650_reg@）大。</p>
+<ul class="pb-legend"><li><span class="pb-dot" data-kind="pepbert"></span>PepBERT（你的模型，8 个权重）</li><li><span class="pb-dot" data-kind="ours"></span>我们跑的其他模型</li><li><span class="pb-dot" data-kind="paper"></span>基准论文里报告的成绩</li></ul>
+
+<h2 class="pb-h2" id="average">平均成绩</h2>
+<p class="pb-p pb-muted">所有模型用同一份数据划分，每个数据集跑 5 次取平均。作为对照，我们重跑的 ESM2-8M 得 @ctl_ours@ 分，论文报告 @ctl_paper@ 分，所以两边的数字可以直接比。</p>
+<div class="pb-pair">
+<section class="pb-card" id="card-cls" data-embeddable><h3 class="pb-h3">22 个天然肽分类数据集</h3><p class="pb-sub">ROC-AUC 平均分，越高越好，瞎猜是 50</p>%RANK:cls%</section>
+<section class="pb-card" id="card-reg" data-embeddable><h3 class="pb-h3">4 个天然肽数值预测数据集</h3><p class="pb-sub">平均误差（MAE），越低越好，圆点越靠左越好</p>%RANK:reg%</section>
+</div>
+
+<h2 class="pb-h2" id="gaps">哪些差距是真的</h2>
+<p class="pb-p">把两个模型在同样的数据划分上逐个相减，再算 95% 区间。区间跨过中间的 0 线，就说明分不出高下。可以看出三点：PepBERT 与 ESM2-8M、HELM-BERT 打平，大小模型也打平；平均比随机森林高 1.5 分左右，只是大模型的区间刚好碰到 0 线；预训练用 UniParc 明显好于三个 UniRef 版本。</p>
+<section class="pb-card" id="card-gaps" data-embeddable><h3 class="pb-h3">22 个分类数据集上的平均差距</h3><p class="pb-sub">单位是分；圆点是平均差，横线是 95% 区间</p>
+<table class="pb-t pb-fr" data-source="paired" data-row-key="key"><thead><tr><th data-field="label">比较</th><th class="plot">差距</th><th data-field="difference">平均差</th><th class="w" data-field="better">赢了几个数据集</th><th>结论</th></tr></thead><tbody data-draw="gaps"></tbody></table></section>
+
+<h2 class="pb-h2" id="pepland">PepLand 分低，多半是训练方式的问题</h2>
+<p class="pb-p">论文里 Pepland 只有 @pepland_paper@ 分，低于没有预训练过的图网络 GIN（@gin_paper@），论文据此认为，用图或 SMILES 这类表示在肽数据上预训练，可能反而有害。我们把 PepLand 的主体冻结、只训练最后的小网络，得到 @pepland_frozen@ 分，和论文接近；让整个模型一起训练，升到 @pepland_full@ 分，22 个数据集全部变好，也超过了 GIN。论文没有写明它怎么训练 PepLand。即便整体训练，PepLand 仍低于 PepBERT、HELM-BERT 和随机森林。</p>
+
+<h2 class="pb-h2" id="modified">化学修饰肽</h2>
+<p class="pb-p">PepBERT 只认识 20 种天然氨基酸，没有参加这一部分。HELM-BERT 平均 @helm_nc@ 分，和传统方法 XGBoost（@xgb_nc@）、RF（@rf_nc@）差不多：4 个数据集里赢了 3 个，但平均只高 @helm_xgb@ 分，在误差范围内。</p>
+<p class="pb-note">这 4 个分类数据集有捷径：有活性的肽 85–93% 末端做了酰胺化，没活性的只有 13–16%。只看这一个特征就能得 @amid@ 分，所以这里的高分不能说明模型真的理解化学修饰。</p>
+<div class="pb-pair">
+<section class="pb-card" id="card-nccls" data-embeddable><h3 class="pb-h3">4 个修饰肽分类数据集</h3><p class="pb-sub">ROC-AUC 平均分，越高越好</p>%RANK:nccls%</section>
+<section class="pb-card" id="card-ncreg" data-embeddable><h3 class="pb-h3">修饰肽的膜通透性</h3><p class="pb-sub">误差（MAE），越低越好。HELM-BERT 预训练时很可能见过其中的肽（没有见过答案）</p>%RANK:ncreg%</section>
+</div>
+
+<h2 class="pb-h2" id="interaction">肽和蛋白的相互作用</h2>
+<p class="pb-note">这两个数据集不适合用来排名。判断是否结合时，所有模型都只比瞎猜（50 分）好一点；预测结合强度时，总猜中间值的误差是 @ppiba_guess@，最好的模型也只降到 1.02 左右。</p>
+<p class="pb-p">%HELMPPI%</p>
+<div class="pb-pair">
+<section class="pb-card" id="card-ppi" data-embeddable><h3 class="pb-h3">是否结合（PpI）</h3><p class="pb-sub">ROC-AUC，越高越好，瞎猜是 50</p>%RANK:ppi%</section>
+<section class="pb-card" id="card-ppiba" data-embeddable><h3 class="pb-h3">结合强度（PpI_ba）</h3><p class="pb-sub">误差（MAE），越低越好，圆点越靠左越好</p>%RANK:ppiba%</section>
+</div>
+
+<h2 class="pb-h2" id="datasets">每个数据集的成绩</h2>
+<p class="pb-p pb-muted">平均值 ± 5 次的标准差。底色越深，在这一行里越靠前。空格表示没有这个成绩。</p>
+<label class="pb-check"><input type="checkbox" class="pb-all">显示全部 36 列模型</label>
+<div class="pb-scroll" id="table-datasets" tabindex="0" role="region" aria-label="每个数据集的成绩，可以左右滚动">
+<table class="pb-t pb-w compact" data-source="per_dataset" data-row-key="dataset"><thead><tr><th data-field="name">数据集</th><th data-field="n">肽的数量</th><th class="b" data-field="best">最好的模型</th>%HEAD%</tr></thead>
+%BODIES%
+</table></div>
+
+<details class="pb-det" id="method"><summary>这些成绩是怎么跑出来的</summary>
+<ul>
+<li>基准是 PepBenchmark（ICLR 2026）的 PepBenchData-50，也就是不超过 50 个氨基酸的肽。训练设置和 5 套划分都按论文：最多 50 轮，学习率 5e-5，每批 64 条，验证集 5 轮不变好就停。</li>
+<li>HELM-BERT 用作者公开的权重；PepLand 用公开权重，“主体冻结”是作者代码的默认用法。PepMNet 是 PepFoundry 那篇论文的模型，公开权重学过抗菌答案，直接用等于泄题，所以按作者的设置从头训练。</li>
+<li>我们还用基准自己的代码重跑了 RF、XGBoost 和 LightGBM。后两个在每个修饰肽数据集上的分数都和论文一样，说明用的是同一份数据。</li>
+<li>PepBERT 大模型在“细菌群体感应”上得了 @quorum@ 分，特别高；去掉这一个数据集，它的平均分是 @large_noq@，名次从第 4 退到第 8。</li>
+<li>UniParc 收录得最全，可能包含测试用的肽（只有序列，没有答案）。这也许是它更好的原因之一，我们没有验证。</li>
+<li>互作部分的蛋白由冻结的 ESM2-150M 表示。用整条蛋白的平均向量时，ESM2-8M 得 @ppi_esm@ 分，和论文的 @ppi_esm_paper@ 对得上，本页用这一版；若改用开头那个标记的向量，ESM2-8M 只有 @ppi_cls_esm@，PepBERT 大模型 @ppi_cls_large@。</li>
+<li>nc-PpI_ba 没有公开划分，没法评测。</li>
+</ul></details>
+</div>
+<script>
+const KINDS = {pepbert: dash.colors[0], ours: dash.colors[1], paper: 'var(--cds-chart-muted)'};
+document.querySelectorAll('.pb-dot').forEach((e) => { e.style.background = KINDS[e.dataset.kind]; });
+document.querySelectorAll('.pb-all').forEach((c) => c.addEventListener('change', () => document.querySelectorAll('.pb-w').forEach((t) => t.classList.toggle('compact', !c.checked))));
+const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fail = (tb, g, cols) => { tb.replaceChildren(); if (g.status === 'error') { const td = make('td', 'pb-muted', '数据没有读出来'); td.colSpan = cols; const tr = make('tr'); tr.append(td); tb.append(tr); } };
+const digits = (g) => (/^(reg|ncreg|ppiba)$/.test(g) ? 3 : 1);
+
+dash.draw('fact', (el) => {
+  const g = dash.data('facts'), r = g.status === 'ok' && g.data.find((d) => d.key === el.dataset.k);
+  el.textContent = r ? (+r.value).toFixed(+r.digits) : '—';
+});
+
+dash.draw('rank', (tb) => {
+  const g = dash.data('averages'); if (g.status !== 'ok') return fail(tb, g, 5);
+  const rows = g.data.filter((r) => r.group === tb.dataset.group), v = rows.map((r) => +r.average), lo = Math.min(...v), hi = Math.max(...v);
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = make('tr', r.kind); tr.dataset.key = r.key;
+    const dot = make('i'); dot.style.left = `${100 * (r.average - lo) / (hi - lo || 1)}%`; dot.style.background = KINDS[r.kind];
+    const track = make('div', 'pb-track'); track.setAttribute('aria-hidden', 'true'); track.append(dot);
+    const plot = make('td', 'plot'); plot.append(track);
+    tr.append(make('td', 'r', r.rank), make('td', 'm', r.label), make('td', 's', r.size || ''), plot, make('td', 'v', (+r.average).toFixed(digits(r.group))));
+    return tr;
+  }));
+});
+
+dash.draw('gaps', (tb) => {
+  const g = dash.data('paired'); if (g.status !== 'ok') return fail(tb, g, 5);
+  const m = 1.05 * Math.max(...g.data.flatMap((r) => [Math.abs(r.low), Math.abs(r.high)])), x = (v) => `${50 + 50 * v / m}%`, sign = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2);
+  tb.replaceChildren(...g.data.map((r) => {
+    const clear = r.low > 0 || r.high < 0, color = clear ? KINDS.pepbert : 'var(--cds-chart-muted)', tr = make('tr'); tr.dataset.key = r.key;
+    const box = make('div', 'pb-iv'), z = make('span', 'z'), l = make('span', 'l'), d = make('span', 'd'); box.setAttribute('role', 'img'); box.setAttribute('aria-label', `平均差 ${sign(r.difference)}，95% 区间 ${sign(r.low)} 到 ${sign(r.high)}`);
+    z.style.left = '50%'; l.style.left = x(+r.low); l.style.right = `${50 - 50 * r.high / m}%`; d.style.left = x(+r.difference); l.style.background = d.style.background = color; box.append(z, l, d);
+    const plot = make('td', 'plot'); plot.append(box);
+    const val = make('td', 'v', sign(+r.difference)), better = make('td', 'v w', `${r.better} / ${r.of}`);
+    tr.append(make('td', 'm', r.label), plot, val, better, make('td', clear ? 'pb-tag' : 'pb-tag no', clear ? (r.low > 0 ? '前者更好' : '后者更好') : '分不出高下'));
+    return tr;
+  }));
+});
+
+dash.draw('wide', (tb) => {
+  const heads = [...tb.closest('table').querySelectorAll('thead th')], g = dash.data('per_dataset'); if (g.status !== 'ok') return fail(tb, g, heads.length);
+  const cols = heads.map((h) => ({f: h.dataset.field, x: h.classList.contains('x')})), low = /^(reg|ncreg|ppiba)$/.test(tb.dataset.group);
+  tb.replaceChildren(...g.data.filter((r) => r.group === tb.dataset.group).map((r) => {
+    const tr = make('tr'); tr.dataset.key = r.dataset; const num = cols.slice(3).map((c) => (r[c.f] ? parseFloat(r[c.f]) : NaN)), ok = num.filter((v) => !isNaN(v)).sort((a, b) => (low ? a - b : b - a));
+    cols.forEach((c, i) => {
+      const td = make('td', c.x ? 'x' : ''); if (i === 0) { td.append(r.name, make('span', 'en', r.dataset)); } else if (i === 1) td.textContent = (+r.n).toLocaleString('en-US'); else if (i === 2) { td.className = 'b'; td.textContent = r.best; }
+      else { td.textContent = r[c.f] || ''; const v = num[i - 3]; if (!isNaN(v) && ok.length > 1) { const p = 1 - ok.indexOf(v) / (ok.length - 1); td.style.background = `color-mix(in srgb, ${KINDS.pepbert} ${Math.round(34 * p * p)}%, transparent)`; } }
+      tr.append(td);
+    });
+    return tr;
+  }));
+});
+</script>

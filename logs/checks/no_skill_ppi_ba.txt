@@ -1,0 +1,2 @@
+<class 'dict'> ['seed_0', 'seed_1', 'seed_2', 'seed_3', 'seed_4']
+PpI_ba MAE of always guessing the training median / mean: [(1.095, 1.096), (1.187, 1.212), (1.006, 1.036), (1.293, 1.302), (1.118, 1.134)] average [1.14  1.156]

@@ -1,0 +1,7 @@
+nc-antibacterial   rows   1644 | ecfp_split.json                    fold 0: 1644 entries, 1644 different, largest 1643 | used in our runs 1644
+nc-antifungal      rows    403 | ecfp_split.json                    fold 0: 403 entries, 403 different, largest 402 | used in our runs 403
+nc-antimicrobial   rows   2453 | ecfp_split.json                    fold 0: 2453 entries, 2453 different, largest 2452 | used in our runs 2453
+nc-hemolytic       rows   3904 | ecfp_split.json                    fold 0: 3904 entries, 3904 different, largest 3903 | used in our runs 3904
+nc-cpp_pampa       rows   6970 | ecfp_split.json                    fold 0: 6970 entries, 6970 different, largest 6969 | used in our runs 6970
+antioxidant        rows   2228 | hybrid_split.json                  fold 0: 2228 entries, 2228 different, largest 2227 | used in our runs 2228
+PpI                rows  44148 | protein_mmseqs_cold_split.json     fold 0: 44148 entries, 44148 different, largest 44147 | used in our runs 44148

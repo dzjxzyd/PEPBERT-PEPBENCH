@@ -1,0 +1,9 @@
+PepBERT-large-UniParc    params=4.95M  max|wrapper-README|=9.5e-07  spaces ok=True  masked-residue acc=0.236
+PepBERT-large-UniRef100  params=4.95M  max|wrapper-README|=9.5e-07  spaces ok=True  masked-residue acc=0.180
+PepBERT-large-UniRef50   params=4.95M  max|wrapper-README|=7.2e-07  spaces ok=True  masked-residue acc=0.191
+PepBERT-large-UniRef90   params=4.95M  max|wrapper-README|=4.8e-07  spaces ok=True  masked-residue acc=0.197
+PepBERT-small-UniParc    params=1.86M  max|wrapper-README|=2.7e-07  spaces ok=True  masked-residue acc=0.219
+PepBERT-small-UniRef100  params=1.86M  max|wrapper-README|=4.8e-07  spaces ok=True  masked-residue acc=0.173
+PepBERT-small-UniRef50   params=1.86M  max|wrapper-README|=2.4e-07  spaces ok=True  masked-residue acc=0.168
+PepBERT-small-UniRef90   params=1.86M  max|wrapper-README|=4.8e-07  spaces ok=True  masked-residue acc=0.173
+datasets 33 | longest peptide 130 | peptides with letters PepBERT lacks: [('hemolytic', 4306, np.int64(50), 2), ('hemolytic_hc50', 1926, np.int64(39), 4)]

@@ -1,0 +1,20 @@
+== nc-antibacterial ['ecfp6.npz', 'ecfp_split.json', 'fasta.csv', 'helm.csv', 'label.csv', 'smiles.csv']
+  n 1644, positives 0.51 | share with any modified residue: pos 0.12 neg 0.18 | with a bond (cyclic/bridged): pos 0.11 neg 0.16 | second chain: pos 0.00 neg 0.00 | median length pos 15 neg 15
+  ROC-AUC from a single count on the paper's test splits: {'modified residues': '44.6 (or 55.4 reversed)', 'length': '54.9 (or 45.1 reversed)'}
+  most common modified monomers, positives: [('dK', 37), ('dL', 36), ('dY', 32), ('dA', 19), ('dP', 11), ('dV', 9), ('dW', 8), ('dF', 7)]
+  negatives: [('gGlu', 57), ('meL', 32), ('dP', 16), ('Me_dA', 15), ('meA', 14), ('dK', 13), ('-pip', 13), ('dA', 12)]
+== nc-antifungal ['ecfp6.npz', 'ecfp_split.json', 'fasta.csv', 'helm.csv', 'label.csv', 'smiles.csv']
+  n 403, positives 0.50 | share with any modified residue: pos 0.15 neg 0.20 | with a bond (cyclic/bridged): pos 0.15 neg 0.13 | second chain: pos 0.00 neg 0.00 | median length pos 16 neg 15
+  ROC-AUC from a single count on the paper's test splits: {'modified residues': '39.5 (or 60.5 reversed)', 'length': '57.5 (or 42.5 reversed)'}
+  most common modified monomers, positives: [('dY', 25), ('dK', 13), ('dL', 7), ('dV', 3), ('dP', 2), ('dF', 2), ('dC', 1), ('dR', 1)]
+  negatives: [('gGlu', 12), ('meL', 11), ('dP', 6), ('dK', 5), ('meA', 5), ('dV', 4), ('dL', 3), ('dR', 3)]
+== nc-antimicrobial ['ecfp6.npz', 'ecfp_split.json', 'fasta.csv', 'helm.csv', 'label.csv', 'smiles.csv']
+  n 2453, positives 0.52 | share with any modified residue: pos 0.20 neg 0.18 | with a bond (cyclic/bridged): pos 0.06 neg 0.12 | second chain: pos 0.00 neg 0.00 | median length pos 16 neg 15
+  ROC-AUC from a single count on the paper's test splits: {'modified residues': '43.0 (or 57.0 reversed)', 'length': '57.7 (or 42.3 reversed)'}
+  most common modified monomers, positives: [('dK', 150), ('dL', 117), ('dW', 49), ('dA', 47), ('dY', 43), ('dF', 38), ('dI', 34), ('dS', 29)]
+  negatives: [('gGlu', 89), ('meL', 42), ('dA', 20), ('meA', 18), ('dV', 16), ('dP', 15), ('Me_dA', 15), ('dK', 14)]
+== nc-hemolytic ['ecfp6.npz', 'ecfp_split.json', 'fasta.csv', 'helm.csv', 'label.csv', 'smiles.csv']
+  n 3904, positives 0.51 | share with any modified residue: pos 0.28 neg 0.20 | with a bond (cyclic/bridged): pos 0.12 neg 0.15 | second chain: pos 0.00 neg 0.00 | median length pos 16 neg 15
+  ROC-AUC from a single count on the paper's test splits: {'modified residues': '54.2 (or 45.8 reversed)', 'length': '55.5 (or 44.5 reversed)'}
+  most common modified monomers, positives: [('gGlu', 217), ('dK', 174), ('dL', 129), ('dA', 64), ('dY', 58), ('dF', 55), ('dW', 50), ('dI', 36)]
+  negatives: [('gGlu', 157), ('meL', 50), ('dK', 35), ('meA', 33), ('Me_dA', 32), ('dP', 29), ('dA', 22), ('-pip', 21)]

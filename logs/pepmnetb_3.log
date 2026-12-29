@@ -1,0 +1,127 @@
+2026-12-28 16:42:23 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 16:42:23 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:42:30 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[W1228 16:42:32.784085675 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 33554432 bytes (free: 36962304, total: 47751888896).
+[W1228 16:42:32.788041742 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 34865152, total: 47751888896).
+[W1228 16:42:32.934131644 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:32.960356821 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 41943040 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:32.055017082 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 7602176, total: 47751888896).
+[W1228 16:42:32.076152171 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 37748736 bytes (free: 24379392, total: 47751888896).
+[W1228 16:42:32.140793494 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 28573696, total: 47751888896).
+[W1228 16:42:32.145104133 CUDACachingAllocator.cpp:3936] memory allocation failed with OOM on device 0 while trying to allocate 44040192 bytes (free: 47448064, total: 47751888896).
+[ERROR] PepMNet antimicrobial fold2
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/eval_graph.py", line 100, in run_dataset
+    t1 = time.time(); pv, pt, hist, n_par = train(key, task, table, make, fwd, y, tr, va, te, 42 + fold); m = {}
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/pepbert_eval/scripts/eval_graph.py", line 76, in train
+    opt.zero_grad(); loss_fn(fwd(model, table.batch(i)), y[i]).backward(); opt.step()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py", line 979, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 0 has a total capacity of 44.47 GiB of which 45.25 MiB is free. Process 19473 has 30.00 MiB memory in use. Process 23890 has 916.00 MiB memory in use. Process 23849 has 916.00 MiB memory in use. Process 23819 has 912.00 MiB memory in use. Process 23901 has 912.00 MiB memory in use. Process 23826 has 916.00 MiB memory in use. Process 23785 has 916.00 MiB memory in use. Process 23846 has 916.00 MiB memory in use. Process 23662 has 914.00 MiB memory in use. Process 23905 has 912.00 MiB memory in use. Process 23800 has 916.00 MiB memory in use. Process 23756 has 916.00 MiB memory in use. Process 23730 has 912.00 MiB memory in use. Process 23926 has 916.00 MiB memory in use. Process 23931 has 914.00 MiB memory in use. Process 36634 has 944.00 MiB memory in use. Process 36716 has 768.00 MiB memory in use. Process 36731 has 942.00 MiB memory in use. Process 36658 has 906.00 MiB memory in use. Process 36737 has 948.00 MiB memory in use. Process 36719 has 904.00 MiB memory in use. Process 62892 has 5.13 GiB memory in use. Process 62900 has 7.62 GiB memory in use. Process 74067 has 1.79 GiB memory in use. Process 74073 has 1.72 GiB memory in use. Process 82423 has 3.15 GiB memory in use. Process 82414 has 3.30 GiB memory in use. Including non-PyTorch memory, this process has 1006.00 MiB memory in use. Process 84903 has 1.03 GiB memory in use. Process 84935 has 1.04 GiB memory in use. Process 84008 has 840.00 MiB memory in use. 5.34 GiB allowed; Of the allocated memory 445.47 MiB is allocated by PyTorch, and 42.53 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+2026-12-28 16:42:32 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 16:42:32 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 16:42:35 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet antibacterial fold0 roc-auc=0.8613 epochs=16 639s lost=0
+2026-12-28 16:53:11 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet antibacterial fold1 roc-auc=0.8742 epochs=23 816s lost=0
+2026-12-28 17:06:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet antibacterial fold3 roc-auc=0.8881 epochs=35 1275s lost=0
+2026-12-28 17:28:02 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:28:02 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:28:04 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet anticancer fold1 roc-auc=0.8868 epochs=43 711s lost=0
+2026-12-28 17:39:53 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:39:53 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:39:55 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet neuropeptide fold1 roc-auc=0.7954 epochs=56 620s lost=0
+2026-12-28 17:50:13 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:50:13 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:50:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet antiviral fold2 roc-auc=0.8231 epochs=38 348s lost=0
+2026-12-28 17:56:02 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 17:56:02 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 17:56:03 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet antiinflamatory fold3 roc-auc=0.7095 epochs=42 393s lost=0
+2026-12-28 18:02:35 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:02:35 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:02:37 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet nonfouling fold1 roc-auc=0.7588 epochs=57 552s lost=0
+2026-12-28 18:11:47 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:11:47 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:11:48 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet antiparasitic fold4 roc-auc=0.8689 epochs=41 335s lost=0
+2026-12-28 18:17:22 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:17:22 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:17:23 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet hemolytic fold4 roc-auc=0.6785 epochs=19 47s lost=0
+2026-12-28 18:18:08 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:18:08 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:18:10 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet toxicity fold3 roc-auc=0.6014 epochs=12 30s lost=0
+2026-12-28 18:18:38 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:18:38 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:18:40 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet ace_inhibitory fold0 roc-auc=0.7577 epochs=38 71s lost=0
+2026-12-28 18:19:50 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:19:50 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:19:51 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet antimicrobial_E_coli_mic fold1 mae=0.6351 epochs=19 35s lost=0
+2026-12-28 18:20:25 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:20:25 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:20:26 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet neurotoxin fold0 roc-auc=0.5115 epochs=11 21s lost=0
+2026-12-28 18:20:46 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet neurotoxin fold3 roc-auc=0.5821 epochs=13 22s lost=0
+2026-12-28 18:21:08 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:21:08 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:21:09 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet antidiabetic fold1 roc-auc=0.7094 epochs=56 87s lost=0
+2026-12-28 18:22:35 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:22:35 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:22:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet antimicrobial_S_aureus_mic fold4 mae=0.6229 epochs=37 60s lost=0
+2026-12-28 18:23:34 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:23:34 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:23:36 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet allergen fold4 roc-auc=0.8892 epochs=68 92s lost=0
+2026-12-28 18:25:06 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:25:06 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:25:08 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====4=== successfully
+[done] PepMNet antioxidant fold4 roc-auc=0.6489 epochs=48 56s lost=0
+2026-12-28 18:26:02 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:02 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:03 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet antimicrobial_P_aeruginosa_mic fold2 mae=0.6478 epochs=28 21s lost=0
+2026-12-28 18:26:23 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:23 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:24 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet dppiv_inhibitors fold2 roc-auc=0.7200 epochs=38 23s lost=0
+2026-12-28 18:26:46 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:26:46 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:26:47 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet bbp fold0 roc-auc=0.6529 epochs=20 9s lost=0
+2026-12-28 18:26:55 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet bbp fold1 roc-auc=0.6705 epochs=17 6s lost=0
+2026-12-28 18:27:01 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====2=== successfully
+[done] PepMNet bbp fold2 roc-auc=0.6201 epochs=37 13s lost=0
+2026-12-28 18:27:14 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:27:14 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:27:15 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====0=== successfully
+[done] PepMNet antiaging fold0 roc-auc=0.3944 epochs=12 6s lost=0
+2026-12-28 18:27:20 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====1=== successfully
+[done] PepMNet antiaging fold1 roc-auc=0.4238 epochs=12 4s lost=0
+2026-12-28 18:27:23 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet antiaging fold3 roc-auc=0.5223 epochs=22 6s lost=0
+2026-12-28 18:27:30 | INFO     | pepbenchmark | Loaded official feature: fasta
+2026-12-28 18:27:30 | INFO     | pepbenchmark | Loaded official feature: label
+2026-12-28 18:27:31 | INFO     | pepbenchmark | Set official split ===hybrid_split=== with seed ====3=== successfully
+[done] PepMNet quorum_sensing fold3 roc-auc=0.6850 epochs=32 11s lost=0
+[worker finished]

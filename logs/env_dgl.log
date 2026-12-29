@@ -1,0 +1,18 @@
+torch ready
+rest ready
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch._custom_class_base'
+  File "/workspace/pepbert_eval/scripts/pepland_graphs.py", line 17, in <module>
+    import torch
+  File "/workspace/pepbert_eval/venv_dgl/lib/python3.12/site-packages/torch/__init__.py", line 237, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch._custom_class_base'
+Traceback (most recent call last):
+  File "/workspace/pepbert_eval/scripts/pepland_graphs.py", line 17, in <module>
+    import torch
+  File "/workspace/pepbert_eval/venv_dgl/lib/python3.12/site-packages/torch/__init__.py", line 237, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch._custom_class_base'

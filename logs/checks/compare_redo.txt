@@ -1,0 +1,16 @@
+compared 130 runs; identical to 4 decimals: 65; within 0.01: 119
+  0.2635  antiaging                        fold 2  first  73.2543  rerun  72.9908  epochs 11 / 11
+  0.1667  quorum_sensing                   fold 3  first  84.8333  rerun  85.0000  epochs 13 / 13
+  0.1361  antiaging                        fold 1  first  59.0476  rerun  59.1837  epochs 6 / 6
+  0.0266  cpp                              fold 0  first  89.7338  rerun  89.7072  epochs 7 / 7
+  0.0236  allergen                         fold 2  first  90.2564  rerun  90.2800  epochs 5 / 5
+  0.0219  allergen                         fold 4  first  90.4786  rerun  90.5005  epochs 6 / 6
+  0.0185  neurotoxin                       fold 4  first  65.7770  rerun  65.7585  epochs 2 / 2
+  0.0165  antioxidant                      fold 1  first  72.6532  rerun  72.6367  epochs 5 / 5
+  0.0164  antioxidant                      fold 0  first  66.9476  rerun  66.9640  epochs 6 / 6
+  0.0129  ace_inhibitory                   fold 4  first  81.6992  rerun  81.6863  epochs 3 / 3
+  0.0108  toxicity                         fold 0  first  68.8056  rerun  68.7948  epochs 2 / 2
+  0.0097  neurotoxin                       fold 0  first  70.4493  rerun  70.4396  epochs 3 / 3
+  0.0095  antiviral                        fold 2  first  85.8870  rerun  85.8964  epochs 2 / 2
+  0.0094  antidiabetic                     fold 2  first  74.8299  rerun  74.8394  epochs 4 / 4
+  0.0092  cpp                              fold 3  first  84.9862  rerun  84.9954  epochs 6 / 6
